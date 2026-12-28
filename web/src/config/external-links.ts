@@ -6,5 +6,5 @@ export const EXTERNAL_LINKS = {
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
   OMAEZAKI_COUNCIL:
-    "https://www.town.kaminokawa.lg.jp/",
+    "https://www.city.utsunomiya.lg.jp/",
 } as const;
