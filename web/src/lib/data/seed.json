@@ -2,521 +2,1652 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年6月益子町議会定例会",
+      "name": "令和8年第2回潮来市議会定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-19",
       "status": "held",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1785396760_doc_126_0.pdf",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会（第55回）と続き、令和9年3月定例会が開催予定です。臨時会の開催有無・日程は公式資料で未確認です。 6月定例会は議会だよりNO.173（令和8年6月定例会）が公式サイトで公表されていますが、PDFはテキスト抽出できず、議案一覧・結果・一般質問と答弁要旨は視覚転記待ちのため未収録です（収録済み分のみ）。会期日も未確認のため空欄です。議員別賛否は公式サイトで確認できていません。"
+      "summary": "令和8年度の流れ：6月定例会（第2回定例会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。令和8年4月から12月までの間に臨時会の開催は公式のお知らせ一覧で確認されていません。 6月定例会では承認2件・報告6件・議案7件の計15件が審議され、一般質問は13人が行いました。議案第30号「令和8年度潮来市一般会計補正予算（第1号）」は鹿島アントラーズクラブハウス移転に向けた調査費をめぐり賛否が分かれ、賛成8・反対7で原案可決されました（議長は採決に加わらず、議員別賛否は議会だより第203号に公表）。一般質問の答弁要旨は議会だより第203号に基づきます。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年9月益子町議会定例会",
+      "id": "r8-sep",
+      "name": "令和8年第3回潮来市議会定例会（9月定例会）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1793244523_doc_126_0.pdf",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
       "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会（第55回）と続き、令和9年3月定例会が開催予定です。臨時会の開催有無・日程は公式資料で未確認です。 9月定例会は議会だよりNO.174（令和8年9月定例会）が公式サイトで公表されていますが、PDFはテキスト抽出できず、議案一覧・結果・一般質問と答弁要旨は視覚転記待ちのため未収録です（収録済み分のみ）。会期日も未確認のため空欄です。議員別賛否は公式サイトで確認できていません。"
+      "summary": "令和8年度の流れ：6月定例会（第2回定例会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。令和8年4月から12月までの間に臨時会の開催は公式のお知らせ一覧で確認されていません。 9月定例会では報告3件・議案10件・認定4件・同意1件・請願1件・発議1件の計20件が審議され、一般質問は13人が行いました。請願第1号は採択され、発議第1号の意見書が原案可決されました。一般質問の答弁要旨は議会だより第204号に基づきます。賛否が分かれた案件の議員別賛否は同号で確認されていません。"
     },
     {
-      "id": "r8-december",
-      "name": "令和8年第55回益子町議会定例会（12月定例会）",
+      "id": "r8-dec",
+      "name": "令和8年第4回潮来市議会定例会（12月定例会）",
       "kind": "定例会",
       "starts_on": "2026-12-01",
-      "ends_on": "2026-12-04",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000654.html",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
       "sort_order": 3,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会（第55回）と続き、令和9年3月定例会が開催予定です。臨時会の開催有無・日程は公式資料で未確認です。 12月定例会は12月1日に開会し、審議予定表では12月4日が第4日です。発議3件・議案7件・陳情3件の計13件と、一般質問10人を収録しました。議会だよりの最新号はNO.174（9月定例会）で12月分は未公表のため、議決結果と答弁要旨は公式サイトで未確認であり、一般質問は通告段階として収録しています。議員別賛否は公式サイトで確認できていません。"
+      "summary": "令和8年度の流れ：6月定例会（第2回定例会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。令和8年4月から12月までの間に臨時会の開催は公式のお知らせ一覧で確認されていません。 12月定例会では議案15件・同意2件の計17件が審議され、全件原案可決・同意でした。一般質問は13人が通告しましたが、答弁要旨を掲載する議会だよりは未発行（最新は第204号、9月定例会分）のため、通告段階として収録しています。議員別賛否は公式資料で確認されていません。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月益子町議会定例会",
+      "name": "令和9年3月潮来市議会定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.mashiko.lg.jp/reiki_int/reiki_honbun/e122RG00000013.html",
+      "source_url": "https://www.city.itako.lg.jp/gikai/",
       "sort_order": 4,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会（第55回）と続き、令和9年3月定例会が開催予定です。臨時会の開催有無・日程は公式資料で未確認です。 定例会は毎年3月・6月・9月・12月に開かれます（益子町議会定例会規則）。令和9年3月定例会は開催予定としてのみ掲載し、日程・議案・質問者は未公表です。"
+      "summary": "令和8年度の流れ：6月定例会（第2回定例会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。令和8年4月から12月までの間に臨時会の開催は公式のお知らせ一覧で確認されていません。 令和9年3月定例会は開催予定としてのみ掲載し、日程・議案・質問者は未公表です。定例会は3月・6月・9月・12月に開催されます。"
     }
   ],
   "bills": [
     {
-      "id": "mashiko-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "益子町議会会議規則の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分事項の承認を求めることについて（潮来市税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mashiko-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "益子町議会委員会条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分事項の承認を求めることについて（潮来市国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mashiko-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "益子町議会傍聴規則の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書について（令和7年度一般会計）",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mashiko-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "益子町敬老祝金条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "事故繰越し繰越計算書について（令和7年度一般会計）",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mashiko-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "益子町地域資源総合管理施設の指定管理者の指定",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "継続費繰越計算書について（令和7年度水道事業会計）",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mashiko-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "繰越計算書について（令和7年度下水道事業会計）",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mashiko-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和8年度益子町一般会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "一般財団法人潮来市開発公社の経営状況について",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mashiko-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度益子町国民健康保険特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "株式会社いたこの経営状況について",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mashiko-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第54号",
+      "id": "itako-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第25号",
       "kind": "議案",
-      "title": "令和8年度益子町後期高齢者医療特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "title": "潮来市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "mashiko-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第55号",
+      "id": "itako-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第26号",
       "kind": "議案",
-      "title": "令和8年度益子町介護保険特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "title": "潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mashiko-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "陳情第1号",
-      "kind": "陳情",
-      "title": "トライアル益子プロセスセンターから発生する騒音被害の改善及び生活環境の保全に関する陳情",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "潮来市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mashiko-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "陳情第2号",
-      "kind": "陳情",
-      "title": "トライアル益子プロセスセンターに係る騒音相談への町の対応の検証・改善についての陳情",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "潮来市火入れに関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mashiko-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "陳情第3号",
-      "kind": "陳情",
-      "title": "益子町環境保全条例における公害防止制度の実効性向上及び改善勧告等への移行基準の明確化を求める陳情",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf",
+      "id": "itako-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "旧津知小学校用地の売買契約について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
       "source_is_pdf": true,
       "sort_order": 13
+    },
+    {
+      "id": "itako-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "令和8年度潮来市一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "itako-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "潮来市印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "itako-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度潮来市健全化判断比率の報告について",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "itako-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度潮来市資金不足比率の報告について",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "itako-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "継続費精算報告書について",
+      "result": "報告済",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "itako-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "潮来市消防団員の定員，任免，給与，服務等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "itako-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例及び潮来市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "itako-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "潮来市土砂等による土地の埋立て等の規制に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "itako-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "潮来工業団地内用地の売買契約について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "itako-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8・9年度 焼却施設2号ガス冷却室及び再燃焼室更新工事）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "itako-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度潮来市一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "itako-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "令和8年度潮来市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "itako-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和8年度潮来市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "itako-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和8年度潮来市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "itako-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "令和8年度潮来市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "itako-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度潮来市歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "itako-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度潮来市水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "itako-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度潮来市工業用水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "itako-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度潮来市下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "itako-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "潮来市監査委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "itako-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書採択を求める請願",
+      "result": "採択",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "itako-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "itako-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "潮来市職員の給与に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "itako-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "潮来市議会議員及び潮来市長の選挙における選挙運動用自動車の使用の公費負担に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "itako-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "潮来市議会議員及び潮来市長の選挙におけるビラの作成の公費負担に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "itako-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "潮来市議会議員及び潮来市長の選挙における選挙運動用ポスターの作成の公費負担に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "itako-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "潮来市手話言語の普及に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "itako-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "潮来市中小企業者等向け制度融資損失補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "itako-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（潮来市水郷旧家磯山邸及び潮来市津軽河岸あと広場）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "itako-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度潮来市一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "itako-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度潮来市国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "itako-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度潮来市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "itako-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度潮来市後期高齢者医療特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "itako-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度潮来市水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "itako-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度潮来市工業用水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "itako-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度潮来市下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "itako-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度潮来市一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "itako-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "潮来市教育委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "itako-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "潮来市公文書開示・個人情報保護審査会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "mashiko-r8-december-01",
+      "bill_id": "itako-r8-june-01",
       "level": "normal",
-      "summary": "「益子町議会会議規則の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第3号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町議会会議規則の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第3号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「専決処分事項の承認を求めることについて（潮来市税条例の一部を改正する条例）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に承認第3号として掲載されています。結果は「承認」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「専決処分事項の承認を求めることについて（潮来市税条例の一部を改正する条例）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に承認第3号として掲載されています。結果は「承認」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-02",
+      "bill_id": "itako-r8-june-02",
       "level": "normal",
-      "summary": "「益子町議会委員会条例の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第4号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町議会委員会条例の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第4号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「専決処分事項の承認を求めることについて（潮来市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に承認第4号として掲載されています。結果は「承認」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「専決処分事項の承認を求めることについて（潮来市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に承認第4号として掲載されています。結果は「承認」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-03",
+      "bill_id": "itako-r8-june-03",
       "level": "normal",
-      "summary": "「益子町議会傍聴規則の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第5号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町議会傍聴規則の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に発議第5号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「繰越明許費繰越計算書について（令和7年度一般会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第1号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「繰越明許費繰越計算書について（令和7年度一般会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第1号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-04",
+      "bill_id": "itako-r8-june-04",
       "level": "normal",
-      "summary": "「益子町敬老祝金条例の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第49号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町敬老祝金条例の一部改正」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第49号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「事故繰越し繰越計算書について（令和7年度一般会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第2号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「事故繰越し繰越計算書について（令和7年度一般会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第2号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-05",
+      "bill_id": "itako-r8-june-05",
       "level": "normal",
-      "summary": "「益子町地域資源総合管理施設の指定管理者の指定」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第50号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町地域資源総合管理施設の指定管理者の指定」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第50号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「継続費繰越計算書について（令和7年度水道事業会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第3号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「継続費繰越計算書について（令和7年度水道事業会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第3号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-06",
+      "bill_id": "itako-r8-june-06",
       "level": "normal",
-      "summary": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第51号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第51号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「繰越計算書について（令和7年度下水道事業会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第4号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「繰越計算書について（令和7年度下水道事業会計）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第4号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-07",
+      "bill_id": "itako-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度益子町一般会計補正予算（第3号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第52号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「令和8年度益子町一般会計補正予算（第3号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第52号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「一般財団法人潮来市開発公社の経営状況について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第5号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「一般財団法人潮来市開発公社の経営状況について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第5号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-08",
+      "bill_id": "itako-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度益子町国民健康保険特別会計補正予算（第2号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第53号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「令和8年度益子町国民健康保険特別会計補正予算（第2号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第53号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「株式会社いたこの経営状況について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第6号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「株式会社いたこの経営状況について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に報告第6号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-09",
+      "bill_id": "itako-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度益子町後期高齢者医療特別会計補正予算（第2号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第54号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「令和8年度益子町後期高齢者医療特別会計補正予算（第2号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第54号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「潮来市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第25号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「潮来市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第25号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-10",
+      "bill_id": "itako-r8-june-10",
       "level": "normal",
-      "summary": "「令和8年度益子町介護保険特別会計補正予算（第3号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第55号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「令和8年度益子町介護保険特別会計補正予算（第3号）」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に議案第55号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第26号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第26号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-11",
+      "bill_id": "itako-r8-june-11",
       "level": "normal",
-      "summary": "「トライアル益子プロセスセンターから発生する騒音被害の改善及び生活環境の保全に関する陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第1号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「トライアル益子プロセスセンターから発生する騒音被害の改善及び生活環境の保全に関する陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第1号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「潮来市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第27号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「潮来市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第27号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-12",
+      "bill_id": "itako-r8-june-12",
       "level": "normal",
-      "summary": "「トライアル益子プロセスセンターに係る騒音相談への町の対応の検証・改善についての陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第2号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「トライアル益子プロセスセンターに係る騒音相談への町の対応の検証・改善についての陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第2号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「潮来市火入れに関する条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第28号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「潮来市火入れに関する条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第28号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
     },
     {
-      "bill_id": "mashiko-r8-december-13",
+      "bill_id": "itako-r8-june-13",
       "level": "normal",
-      "summary": "「益子町環境保全条例における公害防止制度の実効性向上及び改善勧告等への移行基準の明確化を求める陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第3号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "body": "「益子町環境保全条例における公害防止制度の実効性向上及び改善勧告等への移行基準の明確化を求める陳情」は、令和8年第55回益子町議会定例会（12月定例会）の公式付議事件表に陳情第3号として掲載されています。議会だよりの最新号はNO.174（令和8年9月定例会）で12月分は未公表のため、結果は公式サイトで未確認です。公式資料（益子町公式ホームページ）に基づきます。議員別賛否は公式サイトで確認できていません。",
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1652930064_doc_118_0.pdf"
+      "summary": "「旧津知小学校用地の売買契約について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第29号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「旧津知小学校用地の売買契約について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第29号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-june-14",
+      "level": "normal",
+      "summary": "「令和8年度潮来市一般会計補正予算（第1号）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第30号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議会だより第203号「賛否が分かれた案件」によると、鹿島アントラーズクラブハウスの潮来市移転に向けた整備実現可能性調査の委託費2,542万7千円が計上され、反対討論では鹿嶋市との信頼関係を損なうおそれが、賛成討論では費用や立地を調べる「攻めの投資」であることが主張されました。議員別賛否（○＝賛成、×＝反対、議長は採決に加わらず）は、黒須俊行×、鴇田正信×、吉川利一×、和田直子○、佐々木徹×、志村一○、石田裕二×、阿部慶介○、兼平直紀○、小峰進○、平田健三○、箕輪昇○、飯島康弘○、田崎清×、小沼英明×で、賛成8・反対7により可決されました。",
+      "body": "「令和8年度潮来市一般会計補正予算（第1号）」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第30号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議会だより第203号「賛否が分かれた案件」によると、鹿島アントラーズクラブハウスの潮来市移転に向けた整備実現可能性調査の委託費2,542万7千円が計上され、反対討論では鹿嶋市との信頼関係を損なうおそれが、賛成討論では費用や立地を調べる「攻めの投資」であることが主張されました。議員別賛否（○＝賛成、×＝反対、議長は採決に加わらず）は、黒須俊行×、鴇田正信×、吉川利一×、和田直子○、佐々木徹×、志村一○、石田裕二×、阿部慶介○、兼平直紀○、小峰進○、平田健三○、箕輪昇○、飯島康弘○、田崎清×、小沼英明×で、賛成8・反対7により可決されました。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-june-15",
+      "level": "normal",
+      "summary": "「潮来市印鑑条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第31号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "body": "「潮来市印鑑条例の一部改正について」は、令和8年第2回潮来市議会定例会（6月定例会）の公式審議結果（潮来市議会会議報告）に議案第31号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1782810258_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-01",
+      "level": "normal",
+      "summary": "「令和7年度潮来市健全化判断比率の報告について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第7号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市健全化判断比率の報告について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第7号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-02",
+      "level": "normal",
+      "summary": "「令和7年度潮来市資金不足比率の報告について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第8号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市資金不足比率の報告について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第8号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-03",
+      "level": "normal",
+      "summary": "「継続費精算報告書について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第9号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「継続費精算報告書について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に報告第9号として掲載されています。結果は「報告済」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-04",
+      "level": "normal",
+      "summary": "「潮来市消防団員の定員，任免，給与，服務等に関する条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第32号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議会だより第204号によると、消防団員の減少に合わせ定員を630人から530人へ引き下げ、団長が特に必要と認める場合の規定を追加する改正です。",
+      "body": "「潮来市消防団員の定員，任免，給与，服務等に関する条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第32号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議会だより第204号によると、消防団員の減少に合わせ定員を630人から530人へ引き下げ、団長が特に必要と認める場合の規定を追加する改正です。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-05",
+      "level": "normal",
+      "summary": "「潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例及び潮来市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第33号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市家庭的保育事業等の設備及び運営に関する基準を定める条例及び潮来市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第33号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-06",
+      "level": "normal",
+      "summary": "「潮来市土砂等による土地の埋立て等の規制に関する条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第34号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市土砂等による土地の埋立て等の規制に関する条例の一部改正について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第34号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-07",
+      "level": "normal",
+      "summary": "「潮来工業団地内用地の売買契約について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第35号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来工業団地内用地の売買契約について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第35号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-08",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8・9年度 焼却施設2号ガス冷却室及び再燃焼室更新工事）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第36号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「工事請負契約の締結について（令和8・9年度 焼却施設2号ガス冷却室及び再燃焼室更新工事）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第36号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-09",
+      "level": "normal",
+      "summary": "「令和8年度潮来市一般会計補正予算（第2号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第37号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市一般会計補正予算（第2号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第37号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-10",
+      "level": "normal",
+      "summary": "「令和8年度潮来市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第38号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第38号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-11",
+      "level": "normal",
+      "summary": "「令和8年度潮来市介護保険特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第39号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市介護保険特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第39号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-12",
+      "level": "normal",
+      "summary": "「令和8年度潮来市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第40号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第40号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-13",
+      "level": "normal",
+      "summary": "「令和8年度潮来市水道事業会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第41号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市水道事業会計補正予算（第1号）」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に議案第41号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-14",
+      "level": "normal",
+      "summary": "「令和7年度潮来市歳入歳出決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第1号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市歳入歳出決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第1号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-15",
+      "level": "normal",
+      "summary": "「令和7年度潮来市水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第2号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第2号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-16",
+      "level": "normal",
+      "summary": "「令和7年度潮来市工業用水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第3号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市工業用水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第3号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-17",
+      "level": "normal",
+      "summary": "「令和7年度潮来市下水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第4号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和7年度潮来市下水道事業会計決算認定について」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に認定第4号として掲載されています。結果は「認定」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-18",
+      "level": "normal",
+      "summary": "「潮来市監査委員の選任につき同意を求めることについて」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に同意第3号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市監査委員の選任につき同意を求めることについて」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に同意第3号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-19",
+      "level": "normal",
+      "summary": "「教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書採択を求める請願」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に請願第1号として掲載されています。結果は「採択」です。公式資料（潮来市公式ホームページ）に基づきます。 採択を受け、同定例会で発議第1号として意見書が原案可決されました。",
+      "body": "「教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書採択を求める請願」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に請願第1号として掲載されています。結果は「採択」です。公式資料（潮来市公式ホームページ）に基づきます。 採択を受け、同定例会で発議第1号として意見書が原案可決されました。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-sep-20",
+      "level": "normal",
+      "summary": "「教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に発議第1号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「教職員定数改善と義務教育費国庫負担制度堅持のための政府予算に係る意見書」は、令和8年第3回潮来市議会定例会（9月定例会）の公式審議結果（潮来市議会会議報告）に発議第1号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1790812500_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-01",
+      "level": "normal",
+      "summary": "「潮来市職員の給与に関する条例等の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第42号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市職員の給与に関する条例等の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第42号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-02",
+      "level": "normal",
+      "summary": "「潮来市議会議員及び潮来市長の選挙における選挙運動用自動車の使用の公費負担に関する条例の制定について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第43号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市議会議員及び潮来市長の選挙における選挙運動用自動車の使用の公費負担に関する条例の制定について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第43号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-03",
+      "level": "normal",
+      "summary": "「潮来市議会議員及び潮来市長の選挙におけるビラの作成の公費負担に関する条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第44号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市議会議員及び潮来市長の選挙におけるビラの作成の公費負担に関する条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第44号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-04",
+      "level": "normal",
+      "summary": "「潮来市議会議員及び潮来市長の選挙における選挙運動用ポスターの作成の公費負担に関する条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第45号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市議会議員及び潮来市長の選挙における選挙運動用ポスターの作成の公費負担に関する条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第45号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-05",
+      "level": "normal",
+      "summary": "「潮来市手話言語の普及に関する条例の制定について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第46号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市手話言語の普及に関する条例の制定について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第46号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-06",
+      "level": "normal",
+      "summary": "「潮来市中小企業者等向け制度融資損失補償条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第47号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市中小企業者等向け制度融資損失補償条例の一部改正について」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第47号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-07",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（潮来市水郷旧家磯山邸及び潮来市津軽河岸あと広場）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第48号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「公の施設の指定管理者の指定について（潮来市水郷旧家磯山邸及び潮来市津軽河岸あと広場）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第48号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-08",
+      "level": "normal",
+      "summary": "「令和8年度潮来市一般会計補正予算（第3号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第49号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市一般会計補正予算（第3号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第49号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-09",
+      "level": "normal",
+      "summary": "「令和8年度潮来市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第50号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第50号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-10",
+      "level": "normal",
+      "summary": "「令和8年度潮来市介護保険特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第51号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市介護保険特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第51号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-11",
+      "level": "normal",
+      "summary": "「令和8年度潮来市後期高齢者医療特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第52号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市後期高齢者医療特別会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第52号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-12",
+      "level": "normal",
+      "summary": "「令和8年度潮来市水道事業会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第53号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市水道事業会計補正予算（第2号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第53号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-13",
+      "level": "normal",
+      "summary": "「令和8年度潮来市工業用水道事業会計補正予算（第1号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第54号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市工業用水道事業会計補正予算（第1号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第54号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-14",
+      "level": "normal",
+      "summary": "「令和8年度潮来市下水道事業会計補正予算（第1号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第55号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市下水道事業会計補正予算（第1号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第55号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-15",
+      "level": "normal",
+      "summary": "「令和8年度潮来市一般会計補正予算（第4号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第56号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「令和8年度潮来市一般会計補正予算（第4号）」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に議案第56号として掲載されています。結果は「原案可決」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-16",
+      "level": "normal",
+      "summary": "「潮来市教育委員会委員の任命につき同意を求めることについて」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に同意第4号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市教育委員会委員の任命につき同意を求めることについて」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に同意第4号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
+    },
+    {
+      "bill_id": "itako-r8-dec-17",
+      "level": "normal",
+      "summary": "「潮来市公文書開示・個人情報保護審査会委員の任命につき同意を求めることについて」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に同意第5号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "body": "「潮来市公文書開示・個人情報保護審査会委員の任命につき同意を求めることについて」は、令和8年第4回潮来市議会定例会（12月定例会）の公式審議結果（潮来市議会会議報告）に同意第5号として掲載されています。結果は「同意」です。公式資料（潮来市公式ホームページ）に基づきます。 議員別賛否は公式資料で確認されていません。",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1797833199_doc_265_0.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-december",
-      "member_name": "直井睦",
+      "session_id": "r8-june",
+      "member_name": "飯島康弘",
       "faction": null,
       "topics": [
-        "総合振興計画について",
-        "行政窓口等のキャッシュレス化について",
-        "災害対応について"
+        "市民協働の考えから捉えるあやめ園整備事業について",
+        "潮来市の観光政策について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "あやめ園整備は市民協働による除草作業等で「市民の機運醸成」と「おもてなし」を図る事業で、参加者は受付表等で把握していると答えました。観光政策では行政から民間への移行の重要性は共通認識としつつ、嫁入り舟の質の維持に課題があり、あと数年のうちに民間移行が進むとの見解でした（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-december",
-      "member_name": "大内千嘉夫",
+      "session_id": "r8-june",
+      "member_name": "鴇田正信",
       "faction": null,
       "topics": [
-        "企業誘致の進捗について"
+        "潮来市を一年通して観光事業を活性化するには",
+        "潮来市市政施行25周年事業について",
+        "潮来市西町浅間下住宅地について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "藤棚の延長計画は375メートルで今年度は20メートルを施工し、さっぱ舟（ろ舟）は職人不足や材料入手困難のためFRP製の利用も進めていると答えました。西町浅間下住宅地については、ゲリラ豪雨等に備え市全体の排水対策の強化に努めるとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-december",
-      "member_name": "髙橋家光",
+      "session_id": "r8-june",
+      "member_name": "小沼英明",
       "faction": null,
       "topics": [
-        "年間出生数について",
-        "農業振興について"
+        "選挙について",
+        "アントラーズクラブハウス誘致について",
+        "潮来大橋～郵便局裏～水門の川岸通り～十番～日の出の堤防までの川岸通りについて",
+        "公共交通について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "得票同数の場合は選挙長がくじで当選を決めると説明しました。クラブハウス誘致の財政負担は今後の調査で精査し情報開示に努め、投資に失敗しない身の丈に合った事業スキームを提案すると答えました。川岸通りは最高速度40キロの規制がかけられ、公共交通では定額タクシーの先進事例も研究するとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-december",
-      "member_name": "長岡景介",
+      "session_id": "r8-june",
+      "member_name": "兼平直紀",
       "faction": null,
       "topics": [
-        "地域おこし協力隊や大人の地域留学生の今後について",
-        "ましこラボの担う役割等について",
-        "カスタマーハラスメント対策について"
+        "地域防災の要である消防団の体制強化と、市民に寄り添った組織再編について",
+        "健康非常事態からの脱却と「節目検診」への未来投資について",
+        "鹿島アントラーズクラブハウス移転検討に関する経緯と今後の地域開発計画及び財政負担について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "消防団の出動件数や現場の声を広報紙等で可視化し、職員団員は現在26名が在籍していると答えました。節目検診についてはまず現行健診の受診率向上に取り組むとし、クラブハウス移転は過大な負担を避けるリスク管理を徹底し、令和13年度完成を目標に進めるとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-december",
-      "member_name": "佐藤武",
+      "session_id": "r8-june",
+      "member_name": "和田直子",
       "faction": null,
       "topics": [
-        "ましこに関わる人々との地域づくりについて",
-        "ＤＸ（デジタル・トランスフォーメーション）の推進について"
+        "人口減少対策・移住定住政策の効果と評価について",
+        "学校統合に向けた「魅力ある教育環境」の構築と「共育社会」への転換について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "「共育社会」を移住・定住や人口減少対策の柱として位置付ける考えが示されました。部活動や地域クラブ活動への送迎支援は現時点では考えていないものの、統合準備委員会でのアンケートを含め必要性を検討し、教職員の時間外勤務の軽減にも努めると答えました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-december",
-      "member_name": "小島富子",
+      "session_id": "r8-june",
+      "member_name": "志村一",
       "faction": null,
       "topics": [
-        "町の財政計画について",
-        "小中学校給食について"
+        "持続可能なコミュニティバスにするために"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "実証運行の利用者減少は有償運行（300円）への移行が要因の一つと受け止め、第3回実証運行では無料化やバス停追加を行っていると説明しました。公共交通計画の改定に合わせ、タクシー助成等の補完策を含め最適な公共交通の姿を総合的に検討すると答えました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-december",
-      "member_name": "日渡守",
+      "session_id": "r8-june",
+      "member_name": "黒須俊行",
       "faction": null,
       "topics": [
-        "本年度の歳入状況について",
-        "観光行政について",
-        "教育行政について"
+        "防犯カメラ設置について",
+        "有害鳥獣駆除の支援策について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "防犯カメラ設置補助金の令和7年度申請は2件・設置4基で、市内16箇所に設置されており、増設については犯罪の状況を含め調査研究すると答えました。有害鳥獣対策の補助は上限3万円で申込みが増えており、今年度予算30万円を計上し県へ追加要望も行っているとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-december",
-      "member_name": "上野健",
+      "session_id": "r8-june",
+      "member_name": "平田健三",
       "faction": null,
       "topics": [
-        "ケーブルテレビについて",
-        "農業の担い手育成について"
+        "指定暑熱避難施設（クーリングシェルター）について",
+        "家庭用廃食油のリサイクルについて",
+        "過疎地の出産祝金について",
+        "「5歳児健診」について",
+        "妊婦RSウイルス感染症予防接種について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "家庭用廃食油の回収ボックスは設置場所や管理等の課題があり先進自治体の事例を参考に調査研究すると答えました。出産祝金は人口増加などの目に見える効果は現れていないとし、5歳児健診は実施形態や人員体制を調査研究中、妊婦RSウイルスワクチンは定期接種として無料で接種できる体制を整え対象者約170名を見込むとしました。クーリングシェルターの答弁は議会だより第203号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-december",
-      "member_name": "大関保",
+      "session_id": "r8-june",
+      "member_name": "田崎清",
       "faction": null,
       "topics": [
-        "土砂の埋め立て及び盛り土について",
-        "文化財について",
-        "選挙について"
+        "旧津知小学校について",
+        "統合後の潮来一中について",
+        "鹿島アントラーズクラブハウス移転について",
+        "市道1級10号線（立金～台上戸）について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "answer_summary": "旧津知小学校インフラ移設工事の予定価格等が示され、校舎活用は市民ワークショップの意見を聞きながら進めると答えました。統合後の潮来一中の校内トラブルについては経緯と保護者への報告・対応が説明され、クラブハウス移転についてはホームタウン5市との協議の場は設けていないとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-december",
-      "member_name": "関絹江",
+      "session_id": "r8-june",
+      "member_name": "石田裕二",
       "faction": null,
       "topics": [
-        "安定ヨウ素剤について",
-        "デジタル地域通貨「ましコイン」について",
-        "ヤングケアラーについて"
+        "潮来IC周辺の開発について",
+        "地方自治法第97条2項について",
+        "若者移住定住政策について"
+      ],
+      "answer_summary": "潮来IC周辺開発の調査費用は4年間で約5,100万円、今回の補正約2,500万円はクラブハウス移転に向けた調査業務であると説明しました。ホームタウン5市との連携方針は定まっておらず、若者世帯定住促進助成は財政負担のため終了し、物価高騰対策として水道料金減免や商品券配布など広く薄い支援を行っていると答えました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "阿部慶介",
+      "faction": null,
+      "topics": [
+        "子ども達全員が英語を話せる環境作りについて",
+        "使用されないタクシーチケットを使い易くするについて",
+        "古着はごみではない、洋服リサイクルBOXについて"
+      ],
+      "answer_summary": "ALTを活用した「まなびルーム」などで英語に触れる環境づくりを進めると答えました。タクシーチケットの利用が困難な方には心身の状態に合った支援や介護サービスを案内し、古着については民間事業者による宅配回収等の先進事例を研究するとしました（議会だより第203号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "吉川利一",
+      "faction": null,
+      "topics": [
+        "75回水郷潮来あやめ祭りについて",
+        "J1クラブハウスの潮来への移転について",
+        "中学校統合について"
+      ],
+      "answer_summary": "クラブハウス移転の財源は今後の調査業務で精査し、経済波及効果の数値化は今後の課題と答えました。中学校統合は令和11年4月に潮来第二中学校を校地として一校化する計画で、施設全体として十分に余裕がある環境になるとしました。あやめ祭りの答弁は議会だより第203号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "佐々木徹",
+      "faction": null,
+      "topics": [
+        "千葉ロッテマリーンズファーム本拠地誘致のその後",
+        "潮来クリーンセンターの今後について",
+        "潮来保健所について",
+        "日の出の出入り口、ライスセンター前の道路拡幅について"
+      ],
+      "answer_summary": "クリーンセンターは近隣3施設の概要説明を受け、行方市との広域連携が最も相性がいいと考えていると答えました。日の出の道路拡幅は具体的な計画はなく、交通状況や地域からの意見を注視しながら調査研究するとしました。千葉ロッテマリーンズファーム誘致と潮来保健所の答弁は議会だより第203号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1784101258_doc_265_0.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "小沼英明",
+      "faction": null,
+      "topics": [
+        "アントラーズクラブハウス誘致について",
+        "川岸の道路の速度制限について",
+        "物価高騰対策対応重点支援地方臨時交付金について"
+      ],
+      "answer_summary": "クラブハウス移転は来年2月に鹿島アントラーズが最終判断を行い鹿嶋市側から対案が提出されることを確認したと答え、道の駅再整備の計画案は現時点で作成に至っていないとしました。川岸道路は最高速度40キロ指定の工事が予定され当面は法定速度30キロが適用され、臨時交付金の子育て支援事業への活用は制度の趣旨に合致すると答えました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐々木徹",
+      "faction": null,
+      "topics": [
+        "統合中学校の時期の見直しを",
+        "潮来クリーンセンターの今後について",
+        "イノシシ対策の強化について",
+        "日の出地区集中豪雨、線状降水帯に備えた対策を"
+      ],
+      "answer_summary": "統合時の生徒数は約526人と推計され、潮来第二中学校校舎は既存校舎の一部改修で収容可能で教育の質にも無理は生じないと答えました。日の出地区の排水ポンプ能力等が説明され、施設維持のため国へ財政支援要望を行っているとしました。クリーンセンターとイノシシ対策の答弁は議会だより第204号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "和田直子",
+      "faction": null,
+      "topics": [
+        "水害発生時に命を守る避難体制について",
+        "持続可能な有害鳥獣対策の体制整備について"
+      ],
+      "answer_summary": "7月の水害対応避難訓練では地区を細分化した避難行動のシミュレーションまでは行っていないと答え、空調設備のある地区集会所なども避難場所として活用していくとしました。イノシシ捕獲は令和7年度87頭で捕獲が一部の熟練者に集中していることが課題とされ、処理拠点の整備等を調査研究すると答えました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "飯島康弘",
+      "faction": null,
+      "topics": [
+        "空き家､空き地対策および環境保全について",
+        "次世代への主権者教育について"
+      ],
+      "answer_summary": "空き家総数は263件、相談件数は54件（令和7年度）、雑草繁茂の相談は71件で、所有者の特定に時間と費用を要することが課題と答えました。主権者教育では「こども議会」を開催し、こどもたちの声を市政運営に反映できるよう努めるとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "黒須俊行",
+      "faction": null,
+      "topics": [
+        "ごみ処理センターについて",
+        "令和9年度以降のコミニティバス運行等について",
+        "災害時の指定避難所（中学校）の空調設備設置について"
+      ],
+      "answer_summary": "ごみ処理は令和13年度頃に受入れ可能な自治体との共同処理の運用開始を目指し、令和41年度供用開始の広域処理体制へ移行することが当面の目標と答えました。コミュニティバスの令和9年度以降の有料・無料は定まっておらず、指定避難所（中学校）の空調は財政状況に合わせて計画的に整備を進めるとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鴇田正信",
+      "faction": null,
+      "topics": [
+        "市道（牛）4201号線道路拡幅整備について",
+        "潮来クリーンセンターについて",
+        "学校統廃合計画について"
+      ],
+      "answer_summary": "市道（牛）4201号線の拡幅は道路整備計画への位置づけに至っていないと答えました。クリーンセンターは令和8年8月の定例会までに今後の方向性を示すことを約束していた経緯が説明され、学校統廃合は既存中学校を活用して統合する計画で市の中心部に新しく建設する予定はないとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "兼平直紀",
+      "faction": null,
+      "topics": [
+        "稲荷山公園・前川沿いの景観保全と利活用および周辺道路の整備について",
+        "鹿島アントラーズクラブハウス移転検討の進捗と将来構想について"
+      ],
+      "answer_summary": "稲荷山公園は除草や清掃等の現状維持管理を中心に行い、桜並木は造園業者による点検・実態把握を進めていると答えました。クラブハウス整備は他事業を圧迫することなく、補助金活用や財政負担の見通しについて財政課と協議し負担軽減に取り組むとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "阿部慶介",
+      "faction": null,
+      "topics": [
+        "子ども達全員が英語を話せる環境作りについて",
+        "防災行政無線の夏季期間チャイム放送時間変更について",
+        "スマイルスポーツパーク（前川運動公園サッカー場）について"
+      ],
+      "answer_summary": "英語教育はALTの数を増やし調査研究を進めると答えました。防災行政無線の夏季チャイムを午後5時へ変更する要望については内部協議を進めているとし、スマイルスポーツパークは利用者が増えスポーツツーリズムの推進に取り組むとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "田崎清",
+      "faction": null,
+      "topics": [
+        "道の駅の再整備について",
+        "クリーンセンターについて",
+        "市長の主な公約と主要事業について"
+      ],
+      "answer_summary": "市長の主な公約・主要事業の進捗として高速バス駐車場の無料化や警察署・消防署誘致等の状況が説明されました。クリーンセンターは修繕費用の負担を考えると単独の施設を稼働し続けることは困難で、受入れ可能な自治体に対しごみ処理の要請を行うと答えました。道の駅再整備の答弁は議会だより第204号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "平田健三",
+      "faction": null,
+      "topics": [
+        "新たな気象情報と避難所について",
+        "「放課後児童クラブ」ついて",
+        "「社会福祉法等改正法」について",
+        "「地域未来交付金」の更なる活用について"
+      ],
+      "answer_summary": "新たな気象情報は防災無線やメール、SNS等で迅速に周知すると答えました。国の「地域こどもの生活支援強化」補助金による学童クラブ昼食の取組は調査研究を進め、身寄りのない高齢者は令和7年度末で1,457名とされ社協との連携を進めるとし、地域未来交付金による避難所資機材整備も検討するとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "志村一",
+      "faction": null,
+      "topics": [
+        "鹿行広域路線バス北浦ラインが廃止になった地域を回るコミュニティバス実証運行について",
+        "潮来市立図書館駐車場への車両の出入りについて",
+        "学校体育館のエアコン設置について"
+      ],
+      "answer_summary": "北浦ライン廃止地域の実証運行についてはアンケートやヒアリングを通し市民の意見を聞きながら検証すると答えました。図書館駐車場への車両出入りは道路管理者や警察等との協議が必要とし、学校体育館のエアコン設置計画は現時点でなく学校適正化の状況や財政状況に合わせて計画的に整備を進めるとしました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "石田裕二",
+      "faction": null,
+      "topics": [
+        "広域行政について",
+        "ゴミ処理施設の広域化について"
+      ],
+      "answer_summary": "ごみ処理場の広域化が進まなかった理由は周辺自治体側の議会や地域の合意形成が得られなかったためと答えました。行方市との共同処理については、行方市は最終処分場を有することを理由に可燃ごみの受け入れは「不可能」との判断が示された経緯が説明されました（議会だより第204号）。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "吉川利一",
+      "faction": null,
+      "topics": [
+        "潮来市が優先的に取り組む事業について",
+        "潮来市の廃棄物処理計画について",
+        "潮来市地域連携拠点（J1鹿島アントラーズクラブハウス等）について",
+        "中学校統合について",
+        "老朽化した給食センターについて"
+      ],
+      "answer_summary": "地域連携拠点は構想段階のため概算事業費の算出や財源の裏づけは行っておらず、盛土については科学的根拠を基に検討する必要があると答えました。その他の項目の答弁は議会だより第204号に掲載されていません。",
+      "notice_only": false,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1792051750_doc_265_0.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "田崎清",
+      "faction": null,
+      "topics": [
+        "クリーンセンターについて",
+        "クラブハウスについて",
+        "市長の県議選について",
+        "なめかた地域医療センターについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.mashiko.lg.jp/data/doc/1708472720_doc_118_0.pdf",
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "佐々木徹",
+      "faction": null,
+      "topics": [
+        "中学校統合に伴う教員数について",
+        "なめかた地域医療センターの病院機能復活と民意について",
+        "大塚野から西町に抜ける隧道（ずいどう）の改修について",
+        "水郷県民の森を子供の森に"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "兼平直紀",
+      "faction": null,
+      "topics": [
+        "これまでの市政の総括と次期市長選挙への対応について",
+        "鹿島アントラーズクラブハウス移転構想と本市の未来について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "小沼英明",
+      "faction": null,
+      "topics": [
+        "鹿島アントラーズクラブハウス誘致について",
+        "震災復興特別交付税に係る精算漏れ及び過大交付について",
+        "統合中学校について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "飯島康弘",
+      "faction": null,
+      "topics": [
+        "人口減少対策について",
+        "地域おこし協力隊制度について",
+        "外来水生植物ナガエツルノゲイトウ対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "石田裕二",
+      "faction": null,
+      "topics": [
+        "アントラーズクラブハウス誘致について",
+        "商業施設の誘致について",
+        "ゴミ焼却場の広域連携について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "阿部慶介",
+      "faction": null,
+      "topics": [
+        "潮来市の自主財源を増やすふるさと納税について！",
+        "潮来市の情報発信について！",
+        "帯状疱疹ワクチンの助成について！"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "平田健三",
+      "faction": null,
+      "topics": [
+        "「ふるさと住民登録制度」について",
+        "スマホで聞ける「耳で聞くハザードマップ」と感震ブレイカーデモ機の貸出について",
+        "子供を守る「こども性暴力防止法」について",
+        "持続可能な「水郷潮来あやめ園」の通年型観光事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "志村一",
+      "faction": null,
+      "topics": [
+        "永山地区の法面崩落について",
+        "中学校における休日部活動の地域クラブ活動への移行について",
+        "高齢者タクシーについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "吉川利一",
+      "faction": null,
+      "topics": [
+        "永山東地区 急傾斜地について",
+        "廃棄物処理場について",
+        "鹿島アントラーズクラブハウス誘致について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鴇田正信",
+      "faction": null,
+      "topics": [
+        "潮来市に残る北浦海軍航空隊史跡について",
+        "茨城県潮来保健所について",
+        "北浦湖畔の白鳥の里について",
+        "市道（潮）1級1号線 までの古高の三叉路から潮来ゴルフ入り口までの歩道上の街路樹について",
+        "茨城県議会議員選挙について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "和田直子",
+      "faction": null,
+      "topics": [
+        "学校統合により広がる通学範囲の対応について",
+        "児童生徒一人ひとりに応じた学びの機会の保障について",
+        "なめかた地域医療センターの事業承継及び今後の医療提供体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "黒須俊行",
+      "faction": null,
+      "topics": [
+        "防災無線について",
+        "有害鳥獣について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.itako.lg.jp/data/doc/1796017729_doc_265_0.pdf",
+      "sort_order": 13
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "上野健",
+      "name": "黒須俊行",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 2,
-      "name": "佐藤武",
+      "name": "鴇田正信",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 3,
-      "name": "小野澤則子",
-      "role": "副議長",
+      "name": "吉川利一",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 4,
-      "name": "岩﨑秀樹",
-      "role": "議長",
+      "name": "和田直子",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 5,
-      "name": "関絹江",
+      "name": "佐々木徹",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 6,
-      "name": "大内千嘉夫",
+      "name": "志村一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 7,
-      "name": "大関保",
+      "name": "石田裕二",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 8,
-      "name": "日渡守",
+      "name": "阿部慶介",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 9,
-      "name": "小島富子",
-      "role": null,
+      "name": "兼平直紀",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 10,
-      "name": "髙橋家光",
+      "name": "小峰進",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 11,
-      "name": "直井睦",
+      "name": "平田健三",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 12,
-      "name": "星野壽男",
+      "name": "箕輪昇",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 13,
-      "name": "加藤芳男",
+      "name": "飯島康弘",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     },
     {
       "seat_number": 14,
-      "name": "長岡景介",
+      "name": "田崎清",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.mashiko.lg.jp/page/page000163.html"
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "小沼英明",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "飯田幸弘",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.city.itako.lg.jp/gikai/page004919.html"
     }
   ]
 }
