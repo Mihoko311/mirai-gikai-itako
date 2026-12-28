@@ -2,1620 +2,1251 @@
   "sessions": [
     {
       "id": "r8-june",
+      "name": "令和8年第3回市貝町議会定例会（6月定例会）",
       "kind": "定例会",
-      "name": "令和8年第2回小山市議会定例会（6月）",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-03",
+      "status": "held",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
       "sort_order": 1,
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-29",
-      "status": "held",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "令和8年度の流れ：6月定例会（第2回定例会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年2月定例会が開催予定です。 6月定例会は6月4日から6月29日まで26日間の会期で、議案18件・報告16件が上程され、議案は全件原案どおり可決・同意・承認、陳情1件は不採択でした。下水道条例・水道事業給水条例の一部改正は賛成多数（25対1）で、その他は全会一致です。報告16件の件名は公式議案書の転記待ちのため未収録です（収録済み分のみ）。"
+      "summary": "令和8年度の流れ：6月定例会（第3回定例会）、9月定例会（第4回定例会）、12月定例会（第5回定例会）と続きました。令和8年度内の臨時会は公式の令和8年議会会議結果一覧に掲載がありません。令和9年3月定例会の日程は公式サイトで未確認です。 6月定例会では議案第39号から第62号までの24件が議決され、一般質問は4人が行いました。議会だより第199号（令和8年6月定例会）は公表されていますが、答弁要旨は転記待ちのため通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-sep",
+      "id": "r8-september",
+      "name": "令和8年第4回市貝町議会定例会（9月定例会）",
       "kind": "定例会",
-      "name": "令和8年第3回小山市議会定例会（9月）",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-11",
+      "status": "held",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
       "sort_order": 2,
-      "starts_on": "2026-09-04",
-      "ends_on": "2026-09-30",
-      "status": "held",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "9月定例会は9月4日から9月30日まで開かれ、議案27件・報告5件・陳情3件を審議しました。令和7年度一般会計決算は継続審査となり、他の決算は認定、陳情3件は不採択、その他は全会一致で原案どおり可決・同意しました。一般質問の答弁要旨は議会だより第330号の転記待ちです。"
+      "summary": "令和8年度の流れ：6月定例会（第3回定例会）、9月定例会（第4回定例会）、12月定例会（第5回定例会）と続きました。令和8年度内の臨時会は公式の令和8年議会会議結果一覧に掲載がありません。令和9年3月定例会の日程は公式サイトで未確認です。 9月定例会では諮問第1号、議案第63号から第68号、認定第1号から第7号の計14件が議決され、一般質問は4人が行いました。議会だより第200号（令和8年9月定例会）は公表されていますが、答弁要旨は転記待ちのため通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
     },
     {
-      "id": "r8-dec",
+      "id": "r8-december",
+      "name": "令和8年第5回市貝町議会定例会（12月定例会）",
       "kind": "定例会",
-      "name": "令和8年第4回小山市議会定例会（12月）",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-03",
+      "status": "held",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
       "sort_order": 3,
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": null,
-      "summary": "12月定例会は開催されましたが、審議結果・議案書・一般質問通告の公式PDFが検索索引で未確認のため、議案・質問は未収録です（未公表ではなく転記・確認待ち）。会期日も公式資料で未確認のため空欄です。"
-    },
-    {
-      "id": "r9-feb",
-      "kind": "定例会",
-      "name": "令和9年2月小山市議会定例会",
-      "sort_order": 4,
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": null,
-      "summary": "令和9年2月定例会は開催予定です。日程・議案・質問者は未公表です。"
+      "summary": "令和8年度の流れ：6月定例会（第3回定例会）、9月定例会（第4回定例会）、12月定例会（第5回定例会）と続きました。令和8年度内の臨時会は公式の令和8年議会会議結果一覧に掲載がありません。令和9年3月定例会の日程は公式サイトで未確認です。 12月定例会では諮問第2号と議案第69号から第80号の計13件が議決され、請願第1号は委員会付託とされました（件名は公式資料で未確認）。一般質問は6人が行いました。12月定例会分の議会だよりは未公表（最新は第200号・9月定例会分）のため、一般質問は通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
     }
   ],
   "bills": [
     {
-      "id": "oyama-r8-june-01",
-      "kind": "議案",
+      "id": "ichikai-r8-june-01",
+      "session_id": "r8-june",
       "number_label": "議案第39号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 1,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "第9次小山市総合計画基本構想及び基本計画の策定について"
+      "kind": "議案",
+      "title": "専決処分した事件の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 1
     },
     {
-      "id": "oyama-r8-june-02",
-      "kind": "議案",
+      "id": "ichikai-r8-june-02",
+      "session_id": "r8-june",
       "number_label": "議案第40号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 2,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "第8次小山市総合計画基本構想及び基本計画の計画期間の変更について"
+      "kind": "議案",
+      "title": "専決処分した事件の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 2
     },
     {
-      "id": "oyama-r8-june-03",
-      "kind": "議案",
+      "id": "ichikai-r8-june-03",
+      "session_id": "r8-june",
       "number_label": "議案第41号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 3,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "令和8年度小山市一般会計補正予算（第1号）"
+      "kind": "議案",
+      "title": "専決処分した事件の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 3
     },
     {
-      "id": "oyama-r8-june-04",
-      "kind": "議案",
+      "id": "ichikai-r8-june-04",
+      "session_id": "r8-june",
       "number_label": "議案第42号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 4,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "小山市有墓地設置条例の一部改正について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 4
     },
     {
-      "id": "oyama-r8-june-05",
-      "kind": "議案",
+      "id": "ichikai-r8-june-05",
+      "session_id": "r8-june",
       "number_label": "議案第43号",
-      "result": "原案可決（賛成多数25対1）",
-      "session_id": "r8-june",
-      "sort_order": 5,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "小山市下水道条例の一部改正について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 5
     },
     {
-      "id": "oyama-r8-june-06",
-      "kind": "議案",
+      "id": "ichikai-r8-june-06",
+      "session_id": "r8-june",
       "number_label": "議案第44号",
-      "result": "原案可決（賛成多数25対1）",
-      "session_id": "r8-june",
-      "sort_order": 6,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "小山市水道事業給水条例の一部改正について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 6
     },
     {
-      "id": "oyama-r8-june-07",
-      "kind": "議案",
+      "id": "ichikai-r8-june-07",
+      "session_id": "r8-june",
       "number_label": "議案第45号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 7,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "字の区域の変更及び町の区域の設定について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 7
     },
     {
-      "id": "oyama-r8-june-08",
-      "kind": "議案",
+      "id": "ichikai-r8-june-08",
+      "session_id": "r8-june",
       "number_label": "議案第46号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 8,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "建設工事請負契約の締結について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 8
     },
     {
-      "id": "oyama-r8-june-09",
-      "kind": "議案",
+      "id": "ichikai-r8-june-09",
+      "session_id": "r8-june",
       "number_label": "議案第47号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 9,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "建設工事請負契約の締結について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 9
     },
     {
-      "id": "oyama-r8-june-10",
-      "kind": "議案",
+      "id": "ichikai-r8-june-10",
+      "session_id": "r8-june",
       "number_label": "議案第48号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 10,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "財産の取得について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 10
     },
     {
-      "id": "oyama-r8-june-11",
-      "kind": "議案",
+      "id": "ichikai-r8-june-11",
+      "session_id": "r8-june",
       "number_label": "議案第49号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 11,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "財産の取得について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 11
     },
     {
-      "id": "oyama-r8-june-12",
-      "kind": "議案",
+      "id": "ichikai-r8-june-12",
+      "session_id": "r8-june",
       "number_label": "議案第50号",
-      "result": "原案可決",
-      "session_id": "r8-june",
-      "sort_order": 12,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "財産の取得について"
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 12
     },
     {
-      "id": "oyama-r8-june-13",
-      "kind": "議案",
+      "id": "ichikai-r8-june-13",
+      "session_id": "r8-june",
       "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
       "result": "原案同意",
-      "session_id": "r8-june",
-      "sort_order": 13,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "人権擁護委員候補者の推薦について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 13
     },
     {
-      "id": "oyama-r8-june-14",
-      "kind": "議案",
+      "id": "ichikai-r8-june-14",
+      "session_id": "r8-june",
       "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
       "result": "原案同意",
-      "session_id": "r8-june",
-      "sort_order": 14,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "農業委員会委員の任命について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 14
     },
     {
-      "id": "oyama-r8-june-15",
-      "kind": "議案",
+      "id": "ichikai-r8-june-15",
+      "session_id": "r8-june",
       "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "市貝町農業委員会の委員の任命につき同意を求めることについて",
       "result": "原案同意",
-      "session_id": "r8-june",
-      "sort_order": 15,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "固定資産評価審査委員会委員の選任について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 15
     },
     {
-      "id": "oyama-r8-june-16",
-      "kind": "議案",
+      "id": "ichikai-r8-june-16",
+      "session_id": "r8-june",
       "number_label": "議案第54号",
-      "result": "原案承認",
-      "session_id": "r8-june",
-      "sort_order": 16,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "専決処分の承認を求めることについて"
+      "kind": "議案",
+      "title": "市貝町立小中学校の施設開放の管理及び使用に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 16
     },
     {
-      "id": "oyama-r8-june-17",
-      "kind": "議案",
+      "id": "ichikai-r8-june-17",
+      "session_id": "r8-june",
       "number_label": "議案第55号",
-      "result": "原案承認",
-      "session_id": "r8-june",
-      "sort_order": 17,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "専決処分の承認を求めることについて"
+      "kind": "議案",
+      "title": "市貝町印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 17
     },
     {
-      "id": "oyama-r8-june-18",
-      "kind": "議案",
+      "id": "ichikai-r8-june-18",
+      "session_id": "r8-june",
       "number_label": "議案第56号",
-      "result": "原案承認",
-      "session_id": "r8-june",
-      "sort_order": 18,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "専決処分の承認を求めることについて"
-    },
-    {
-      "id": "oyama-r8-june-19",
-      "kind": "陳情",
-      "number_label": "陳情第8-1号",
-      "result": "不採択",
-      "session_id": "r8-june",
-      "sort_order": 19,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "title": "医療・介護提供体制の維持に向けた意見書提出を求める陳情書"
-    },
-    {
-      "id": "oyama-r8-sep-01",
       "kind": "議案",
+      "title": "市貝町農業集落排水処理施設の管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "ichikai-r8-june-19",
+      "session_id": "r8-june",
       "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "市貝町下水道条例の一部改正について",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 1,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和8年度小山市一般会計補正予算（第2号）"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 19
     },
     {
-      "id": "oyama-r8-sep-02",
-      "kind": "議案",
+      "id": "ichikai-r8-june-20",
+      "session_id": "r8-june",
       "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "町有財産の取得について",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 2,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和8年度小山市介護保険特別会計補正予算（第1号）"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 20
     },
     {
-      "id": "oyama-r8-sep-03",
-      "kind": "議案",
+      "id": "ichikai-r8-june-21",
+      "session_id": "r8-june",
       "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度市貝町一般会計補正予算（第1号）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 3,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和8年度小山市下水道事業会計補正予算（第1号）"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 21
     },
     {
-      "id": "oyama-r8-sep-04",
-      "kind": "議案",
+      "id": "ichikai-r8-june-22",
+      "session_id": "r8-june",
       "number_label": "議案第60号",
-      "result": "継続審査",
-      "session_id": "r8-sep",
-      "sort_order": 4,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市一般会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "令和8年度市貝町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 22
     },
     {
-      "id": "oyama-r8-sep-05",
-      "kind": "議案",
+      "id": "ichikai-r8-june-23",
+      "session_id": "r8-june",
       "number_label": "議案第61号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 5,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市国民健康保険特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "令和8年度市貝町農業集落排水事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 23
     },
     {
-      "id": "oyama-r8-sep-06",
-      "kind": "議案",
+      "id": "ichikai-r8-june-24",
+      "session_id": "r8-june",
       "number_label": "議案第62号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 6,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市介護保険特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "令和8年度市貝町公共下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109",
+      "source_is_pdf": false,
+      "sort_order": 24
     },
     {
-      "id": "oyama-r8-sep-07",
-      "kind": "議案",
+      "id": "ichikai-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "ichikai-r8-september-02",
+      "session_id": "r8-september",
       "number_label": "議案第63号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 7,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市後期高齢者医療特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 2
     },
     {
-      "id": "oyama-r8-sep-08",
-      "kind": "議案",
+      "id": "ichikai-r8-september-03",
+      "session_id": "r8-september",
       "number_label": "議案第64号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 8,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市病院事業債管理事業特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "市貝町教育委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 3
     },
     {
-      "id": "oyama-r8-sep-09",
-      "kind": "議案",
+      "id": "ichikai-r8-september-04",
+      "session_id": "r8-september",
       "number_label": "議案第65号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 9,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市墓園やすらぎの森事業特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "市貝町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 4
     },
     {
-      "id": "oyama-r8-sep-10",
-      "kind": "議案",
+      "id": "ichikai-r8-september-05",
+      "session_id": "r8-september",
       "number_label": "議案第66号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 10,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市栃木県南地方卸売市場特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "市貝町手数料条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 5
     },
     {
-      "id": "oyama-r8-sep-11",
-      "kind": "議案",
+      "id": "ichikai-r8-september-06",
+      "session_id": "r8-september",
       "number_label": "議案第67号",
-      "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 11,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市与良川水系湛水防除事業特別会計歳入歳出決算の認定について"
+      "kind": "議案",
+      "title": "令和8年度市貝町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 6
     },
     {
-      "id": "oyama-r8-sep-12",
-      "kind": "議案",
+      "id": "ichikai-r8-september-07",
+      "session_id": "r8-september",
       "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和8年度市貝町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "ichikai-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度市貝町一般会計歳入歳出決算認定について",
       "result": "原案認定",
-      "session_id": "r8-sep",
-      "sort_order": 12,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市公共用地先行取得事業特別会計歳入歳出決算の認定について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 8
     },
     {
-      "id": "oyama-r8-sep-13",
-      "kind": "議案",
+      "id": "ichikai-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度市貝町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "ichikai-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度市貝町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "ichikai-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度市貝町介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "ichikai-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度市貝町奨学金貸与費特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "ichikai-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度市貝町農業集落排水事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "ichikai-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度市貝町公共下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "ichikai-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "ichikai-r8-december-02",
+      "session_id": "r8-december",
       "number_label": "議案第69号",
-      "result": "原案可決及び認定",
-      "session_id": "r8-sep",
-      "sort_order": 13,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市水道事業会計利益の処分及び決算の認定について"
+      "kind": "議案",
+      "title": "専決処分した事件の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 2
     },
     {
-      "id": "oyama-r8-sep-14",
-      "kind": "議案",
+      "id": "ichikai-r8-december-03",
+      "session_id": "r8-december",
       "number_label": "議案第70号",
-      "result": "原案可決及び認定",
-      "session_id": "r8-sep",
-      "sort_order": 14,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "令和7年度小山市下水道事業会計利益の処分及び決算の認定について"
+      "kind": "議案",
+      "title": "市貝町監査委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 3
     },
     {
-      "id": "oyama-r8-sep-15",
-      "kind": "議案",
+      "id": "ichikai-r8-december-04",
+      "session_id": "r8-december",
       "number_label": "議案第71号",
-      "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 15,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市税条例の一部改正について"
+      "kind": "議案",
+      "title": "市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 4
     },
     {
-      "id": "oyama-r8-sep-16",
-      "kind": "議案",
+      "id": "ichikai-r8-december-05",
+      "session_id": "r8-december",
       "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "市貝町課設置条例条例の一部改正について",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 16,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市都市計画税条例の一部改正について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 5
     },
     {
-      "id": "oyama-r8-sep-17",
-      "kind": "議案",
+      "id": "ichikai-r8-december-06",
+      "session_id": "r8-december",
       "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "市貝町廃棄物の処理及び清掃に関する条例の一部改正について",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 17,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市出張所設置条例の一部改正について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 6
     },
     {
-      "id": "oyama-r8-sep-18",
-      "kind": "議案",
+      "id": "ichikai-r8-december-07",
+      "session_id": "r8-december",
       "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 18,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 7
     },
     {
-      "id": "oyama-r8-sep-19",
-      "kind": "議案",
+      "id": "ichikai-r8-december-08",
+      "session_id": "r8-december",
       "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（市貝町芝ざくら公園・市貝町芝ざくら交流センター）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 19,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市都市公園条例の一部改正等について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 8
     },
     {
-      "id": "oyama-r8-sep-20",
-      "kind": "議案",
+      "id": "ichikai-r8-december-09",
+      "session_id": "r8-december",
       "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（市貝町立図書館・市貝町立歴史民俗資料館）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 20,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "小山市学童保育館条例の一部改正について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 9
     },
     {
-      "id": "oyama-r8-sep-21",
-      "kind": "議案",
+      "id": "ichikai-r8-december-10",
+      "session_id": "r8-december",
       "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度市貝町一般会計補正予算（第4号）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 21,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "指定管理者の指定について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 10
     },
     {
-      "id": "oyama-r8-sep-22",
-      "kind": "議案",
+      "id": "ichikai-r8-december-11",
+      "session_id": "r8-december",
       "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度市貝町国民健康保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 22,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "建設工事請負契約の締結について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 11
     },
     {
-      "id": "oyama-r8-sep-23",
-      "kind": "議案",
+      "id": "ichikai-r8-december-12",
+      "session_id": "r8-december",
       "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和8年度市貝町後期高齢者医療特別会計補正予算（第1号）",
       "result": "原案可決",
-      "session_id": "r8-sep",
-      "sort_order": 23,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "建設工事請負契約の一部変更について"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 12
     },
     {
-      "id": "oyama-r8-sep-24",
-      "kind": "議案",
+      "id": "ichikai-r8-december-13",
+      "session_id": "r8-december",
       "number_label": "議案第80号",
-      "result": "原案同意",
-      "session_id": "r8-sep",
-      "sort_order": 24,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "人権擁護委員候補者の推薦について"
-    },
-    {
-      "id": "oyama-r8-sep-25",
       "kind": "議案",
-      "number_label": "議案第81号",
-      "result": "原案同意",
-      "session_id": "r8-sep",
-      "sort_order": 25,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "教育委員会委員の任命について"
+      "title": "令和8年度市貝町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200",
+      "source_is_pdf": false,
+      "sort_order": 13
     },
     {
-      "id": "oyama-r8-sep-26",
-      "kind": "議案",
-      "number_label": "議案第82号",
-      "result": "原案同意",
-      "session_id": "r8-sep",
-      "sort_order": 26,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "固定資産評価審査委員会委員の選任について"
-    },
-    {
-      "id": "oyama-r8-sep-27",
-      "kind": "議案",
-      "number_label": "議案第83号",
-      "result": "原案同意",
-      "session_id": "r8-sep",
-      "sort_order": 27,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "公平委員会委員の選任について"
-    },
-    {
-      "id": "oyama-r8-sep-28",
-      "kind": "報告",
-      "number_label": "報告第20号",
-      "result": "議決なし（報告）",
-      "session_id": "r8-sep",
-      "sort_order": 28,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "title": "専決処分の報告について"
-    },
-    {
-      "id": "oyama-r8-sep-29",
-      "kind": "報告",
-      "number_label": "報告第21号",
-      "result": "議決なし（報告）",
-      "session_id": "r8-sep",
-      "sort_order": 29,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "title": "専決処分の報告について"
-    },
-    {
-      "id": "oyama-r8-sep-30",
-      "kind": "報告",
-      "number_label": "報告第22号",
-      "result": "議決なし（報告）",
-      "session_id": "r8-sep",
-      "sort_order": 30,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "title": "令和7年度小山市一般会計継続費の精算報告について"
-    },
-    {
-      "id": "oyama-r8-sep-31",
-      "kind": "報告",
-      "number_label": "報告第23号",
-      "result": "議決なし（報告）",
-      "session_id": "r8-sep",
-      "sort_order": 31,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "title": "令和7年度小山市下水道事業会計継続費の精算報告について"
-    },
-    {
-      "id": "oyama-r8-sep-32",
-      "kind": "報告",
-      "number_label": "報告第24号",
-      "result": "議決なし（報告）",
-      "session_id": "r8-sep",
-      "sort_order": 32,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "title": "令和7年度小山市財政の健全化判断比率及び資金不足比率の報告について"
-    },
-    {
-      "id": "oyama-r8-sep-33",
-      "kind": "陳情",
-      "number_label": "陳情第8-2号",
-      "result": "不採択",
-      "session_id": "r8-sep",
-      "sort_order": 33,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書"
-    },
-    {
-      "id": "oyama-r8-sep-34",
-      "kind": "陳情",
-      "number_label": "陳情第8-3号",
-      "result": "不採択",
-      "session_id": "r8-sep",
-      "sort_order": 34,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "会計年度任用職員の勤務条件に関する陳情"
-    },
-    {
-      "id": "oyama-r8-sep-35",
-      "kind": "陳情",
-      "number_label": "陳情第8-4号",
-      "result": "不採択",
-      "session_id": "r8-sep",
-      "sort_order": 35,
-      "source_is_pdf": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "title": "非現業の職員の労働基準監督に関する陳情"
+      "id": "ichikai-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "（件名は公式資料で未確認）",
+      "result": "委員会付託",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/240",
+      "source_is_pdf": false,
+      "sort_order": 14
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "oyama-r8-june-01",
-      "body": "「第9次小山市総合計画基本構想及び基本計画の策定について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-01",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「第9次小山市総合計画基本構想及び基本計画の策定について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第39号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第39号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第39号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-02",
-      "body": "「第8次小山市総合計画基本構想及び基本計画の計画期間の変更について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-02",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「第8次小山市総合計画基本構想及び基本計画の計画期間の変更について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第40号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第40号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第40号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-03",
-      "body": "「令和8年度小山市一般会計補正予算（第1号）」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-03",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「令和8年度小山市一般会計補正予算（第1号）」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第41号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第41号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第41号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-04",
-      "body": "「小山市有墓地設置条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-04",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「小山市有墓地設置条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第42号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第42号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-05",
-      "body": "「小山市下水道条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第43号として掲載されています。結果は「原案可決（賛成多数25対1）」です。公式資料（小山市公式ホームページ）に基づきます。議員別賛否は公式審議結果PDFの賛否一覧表に公表されています。",
+      "bill_id": "ichikai-r8-june-05",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「小山市下水道条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第43号として掲載されています。結果は「原案可決（賛成多数25対1）」です。公式資料（小山市公式ホームページ）に基づきます。議員別賛否は公式審議結果PDFの賛否一覧表に公表されています。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第43号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第43号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-06",
-      "body": "「小山市水道事業給水条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第44号として掲載されています。結果は「原案可決（賛成多数25対1）」です。公式資料（小山市公式ホームページ）に基づきます。議員別賛否は公式審議結果PDFの賛否一覧表に公表されています。",
+      "bill_id": "ichikai-r8-june-06",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「小山市水道事業給水条例の一部改正について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第44号として掲載されています。結果は「原案可決（賛成多数25対1）」です。公式資料（小山市公式ホームページ）に基づきます。議員別賛否は公式審議結果PDFの賛否一覧表に公表されています。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第44号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第44号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-07",
-      "body": "「字の区域の変更及び町の区域の設定について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-07",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「字の区域の変更及び町の区域の設定について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第45号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第45号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-08",
-      "body": "「建設工事請負契約の締結について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-08",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「建設工事請負契約の締結について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第46号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第46号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-09",
-      "body": "「建設工事請負契約の締結について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-09",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「建設工事請負契約の締結について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第47号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第47号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-10",
-      "body": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-10",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第48号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第48号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-11",
-      "body": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-11",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第49号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第49号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-12",
-      "body": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-12",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「財産の取得について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第50号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第50号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-13",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第51号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-13",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第51号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第51号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第51号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-14",
-      "body": "「農業委員会委員の任命について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第52号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-14",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「農業委員会委員の任命について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第52号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第52号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第52号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-15",
-      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第53号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-15",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第53号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第53号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業委員会の委員の任命につき同意を求めることについて」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第53号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-16",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第54号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-16",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第54号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町立小中学校の施設開放の管理及び使用に関する条例の制定について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町立小中学校の施設開放の管理及び使用に関する条例の制定について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-17",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第55号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-17",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第55号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町印鑑条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町印鑑条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-18",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第56号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-18",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回小山市議会定例会（6月）の公式資料に議案第56号として掲載されています。結果は「原案承認」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町農業集落排水処理施設の管理に関する条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町農業集落排水処理施設の管理に関する条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-june-19",
-      "body": "「医療・介護提供体制の維持に向けた意見書提出を求める陳情書」は、令和8年第2回小山市議会定例会（6月）の公式資料に陳情第8-1号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-19",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1782795248_doc_570_0.pdf",
-      "summary": "「医療・介護提供体制の維持に向けた意見書提出を求める陳情書」は、令和8年第2回小山市議会定例会（6月）の公式資料に陳情第8-1号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町下水道条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町下水道条例の一部改正について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-01",
-      "body": "「令和8年度小山市一般会計補正予算（第2号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第57号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-20",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和8年度小山市一般会計補正予算（第2号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第57号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「町有財産の取得について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「町有財産の取得について」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-02",
-      "body": "「令和8年度小山市介護保険特別会計補正予算（第1号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第58号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-21",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和8年度小山市介護保険特別会計補正予算（第1号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第58号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町一般会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町一般会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-03",
-      "body": "「令和8年度小山市下水道事業会計補正予算（第1号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第59号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-22",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和8年度小山市下水道事業会計補正予算（第1号）」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第59号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町介護保険特別会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第60号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町介護保険特別会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第60号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-04",
-      "body": "「令和7年度小山市一般会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第60号として掲載されています。結果は「継続審査」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-23",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市一般会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第60号として掲載されています。結果は「継続審査」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町農業集落排水事業会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第61号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町農業集落排水事業会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第61号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-05",
-      "body": "「令和7年度小山市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第61号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-june-24",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第61号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町公共下水道事業会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第62号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町公共下水道事業会計補正予算（第1号）」は、令和8年第3回市貝町議会定例会（6月定例会）の公式会議結果に議案第62号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2109"
     },
     {
-      "bill_id": "oyama-r8-sep-06",
-      "body": "「令和7年度小山市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第62号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-01",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第62号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に諮問第1号として掲載されています。結果は「適任」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に諮問第1号として掲載されています。結果は「適任」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-07",
-      "body": "「令和7年度小山市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第63号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-02",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第63号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第63号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第63号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-08",
-      "body": "「令和7年度小山市病院事業債管理事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第64号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-03",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市病院事業債管理事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第64号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町教育委員会の委員の任命につき同意を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第64号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町教育委員会の委員の任命につき同意を求めることについて」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第64号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-09",
-      "body": "「令和7年度小山市墓園やすらぎの森事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第65号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-04",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市墓園やすらぎの森事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第65号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第65号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第65号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-10",
-      "body": "「令和7年度小山市栃木県南地方卸売市場特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第66号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-05",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市栃木県南地方卸売市場特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第66号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町手数料条例の一部改正について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第66号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町手数料条例の一部改正について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第66号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-11",
-      "body": "「令和7年度小山市与良川水系湛水防除事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第67号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-06",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市与良川水系湛水防除事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第67号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町一般会計補正予算（第2号）」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第67号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町一般会計補正予算（第2号）」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第67号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-12",
-      "body": "「令和7年度小山市公共用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第68号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-07",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市公共用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第68号として掲載されています。結果は「原案認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第68号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に議案第68号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-13",
-      "body": "「令和7年度小山市水道事業会計利益の処分及び決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第69号として掲載されています。結果は「原案可決及び認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-08",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市水道事業会計利益の処分及び決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第69号として掲載されています。結果は「原案可決及び認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町一般会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町一般会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-14",
-      "body": "「令和7年度小山市下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第70号として掲載されています。結果は「原案可決及び認定」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-09",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「令和7年度小山市下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第70号として掲載されています。結果は「原案可決及び認定」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-15",
-      "body": "「小山市税条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-10",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市税条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-16",
-      "body": "「小山市都市計画税条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第72号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-11",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市都市計画税条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第72号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町介護保険特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町介護保険特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-17",
-      "body": "「小山市出張所設置条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-12",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市出張所設置条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町奨学金貸与費特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町奨学金貸与費特別会計歳入歳出決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-18",
-      "body": "「小山市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第74号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-13",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第74号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町農業集落排水事業会計決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町農業集落排水事業会計決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-19",
-      "body": "「小山市都市公園条例の一部改正等について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第75号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-september-14",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市都市公園条例の一部改正等について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第75号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和7年度市貝町公共下水道事業会計決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和7年度市貝町公共下水道事業会計決算認定について」は、令和8年第4回市貝町議会定例会（9月定例会）の公式会議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2164"
     },
     {
-      "bill_id": "oyama-r8-sep-20",
-      "body": "「小山市学童保育館条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第76号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-01",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「小山市学童保育館条例の一部改正について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第76号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に諮問第2号として掲載されています。結果は「適任」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に諮問第2号として掲載されています。結果は「適任」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-21",
-      "body": "「指定管理者の指定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第77号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-02",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「指定管理者の指定について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第77号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「専決処分した事件の承認について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第69号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「専決処分した事件の承認について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第69号として掲載されています。結果は「原案承認」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-22",
-      "body": "「建設工事請負契約の締結について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第78号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-03",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「建設工事請負契約の締結について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第78号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町監査委員の選任につき同意を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第70号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町監査委員の選任につき同意を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第70号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-23",
-      "body": "「建設工事請負契約の一部変更について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第79号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-04",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「建設工事請負契約の一部変更について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第79号として掲載されています。結果は「原案可決」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第71号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第71号として掲載されています。結果は「原案同意」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-24",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第80号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-05",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第80号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町課設置条例条例の一部改正について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第72号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町課設置条例条例の一部改正について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第72号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-25",
-      "body": "「教育委員会委員の任命について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第81号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-06",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「教育委員会委員の任命について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第81号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「市貝町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第73号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「市貝町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第73号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-26",
-      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第82号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-07",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第82号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第74号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第74号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-27",
-      "body": "「公平委員会委員の選任について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第83号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-08",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「公平委員会委員の選任について」は、令和8年第3回小山市議会定例会（9月）の公式資料に議案第83号として掲載されています。結果は「原案同意」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「指定管理者の指定について（市貝町芝ざくら公園・市貝町芝ざくら交流センター）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第75号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「指定管理者の指定について（市貝町芝ざくら公園・市貝町芝ざくら交流センター）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第75号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-28",
-      "body": "「専決処分の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第20号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-09",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "summary": "「専決処分の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第20号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「指定管理者の指定について（市貝町立図書館・市貝町立歴史民俗資料館）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第76号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「指定管理者の指定について（市貝町立図書館・市貝町立歴史民俗資料館）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第76号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-29",
-      "body": "「専決処分の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第21号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-10",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "summary": "「専決処分の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第21号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町一般会計補正予算（第4号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第77号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町一般会計補正予算（第4号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第77号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-30",
-      "body": "「令和7年度小山市一般会計継続費の精算報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第22号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-11",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "summary": "「令和7年度小山市一般会計継続費の精算報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第22号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町国民健康保険特別会計補正予算（第1号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第78号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町国民健康保険特別会計補正予算（第1号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第78号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-31",
-      "body": "「令和7年度小山市下水道事業会計継続費の精算報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第23号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-12",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "summary": "「令和7年度小山市下水道事業会計継続費の精算報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第23号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第79号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第79号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-32",
-      "body": "「令和7年度小山市財政の健全化判断比率及び資金不足比率の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第24号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-13",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788227667_doc_570_0.pdf",
-      "summary": "「令和7年度小山市財政の健全化判断比率及び資金不足比率の報告について」は、令和8年第3回小山市議会定例会（9月）の公式資料に報告第24号として掲載されています。結果は「議決なし（報告）」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "「令和8年度市貝町介護保険特別会計補正予算（第2号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第80号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "body": "「令和8年度市貝町介護保険特別会計補正予算（第2号）」は、令和8年第5回市貝町議会定例会（12月定例会）の公式会議結果に議案第80号として掲載されています。結果は「原案可決」です。公式資料（市貝町公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/2200"
     },
     {
-      "bill_id": "oyama-r8-sep-33",
-      "body": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-2号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。",
+      "bill_id": "ichikai-r8-december-14",
       "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-2号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。"
-    },
-    {
-      "bill_id": "oyama-r8-sep-34",
-      "body": "「会計年度任用職員の勤務条件に関する陳情」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-3号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。",
-      "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「会計年度任用職員の勤務条件に関する陳情」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-3号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。"
-    },
-    {
-      "bill_id": "oyama-r8-sep-35",
-      "body": "「非現業の職員の労働基準監督に関する陳情」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-4号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。",
-      "level": "normal",
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1790755056_doc_570_0.pdf",
-      "summary": "「非現業の職員の労働基準監督に関する陳情」は、令和8年第3回小山市議会定例会（9月）の公式資料に陳情第8-4号として掲載されています。結果は「不採択」です。公式資料（小山市公式ホームページ）に基づきます。"
+      "summary": "請願第1号は、令和8年第5回市貝町議会定例会（12月定例会）の公式日程に「請願第1号（委員会付託）」として掲載されています。件名と審査結果は公式資料で未確認です。議員別賛否は公式サイトで公表されていません。",
+      "body": "請願第1号は、令和8年第5回市貝町議会定例会（12月定例会）の公式日程に「請願第1号（委員会付託）」として掲載されています。件名と審査結果は公式資料で未確認です。議員別賛否は公式サイトで公表されていません。",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/240"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "高橋栄",
-      "faction": "自民未来塾",
+      "member_name": "小沢岩夫",
+      "faction": null,
       "topics": [
-        "今後の公共施設整備",
-        "地域未来投資促進法",
-        "「小山市おもいがわ商工会」予算",
-        "地域エネルギー会社の設立",
-        "小山市の公共の場所（小山駅周辺含む）における治安対策の条例",
-        "「9.23手話の日」に関する事業",
-        "乙女小学校と乙女中学校校舎の移転・建て替え計画",
-        "都市計画道路3・4・7号小山野木線の進捗状況"
+        "コメ価格の変動について",
+        "再生二期作の推進について"
       ],
-      "answer_summary": "商工会イベント予算は実効性のある支援策と物価高騰を勘案し適切な確保に努めると答弁。治安対策条例は迷惑行為防止条例の協議を開始し、12月議会への条例案提出を目指すとした（議会だより第329号）。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2086",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "嶋田積男",
-      "faction": "市政会",
+      "member_name": "永山廣美",
+      "faction": null,
       "topics": [
-        "令和8年度予算執行状況",
-        "市民生活行政（特殊詐欺対策・住宅防犯設備等購入補助）",
-        "小山の花火",
-        "教育行政（特別支援教育サポーター）",
-        "消防行政（高機能消防指令センター更新後の効果）"
+        "市貝温泉健康保養センターについて",
+        "真岡鐡道と市貝町の在り方について"
       ],
-      "answer_summary": "令和8年の小山の花火は思川右岸の無料観覧エリアも事前予約制の有料観覧席として混雑防止に努めると答弁。特別支援教育サポーターは周知・研修・処遇改善で人材確保につなげるとした。島朋幸議員が市民生活行政で関連質問を行った。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2086",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "直井一博",
-      "faction": "市民派21",
+      "member_name": "山口幸佑",
+      "faction": null,
       "topics": [
-        "令和7年度決算",
-        "共生社会の実現",
-        "福祉行政",
-        "物価変動等への対応",
-        "行政経営",
-        "文化財行政（中久喜城跡の保存活用・整備等）"
+        "自治会の持続可能性と行政の役割について"
       ],
-      "answer_summary": "自治会公民館建替えはコミュニティ助成事業を勧めており、自治会振興費の助成額引上げを検討すると答弁。中久喜城跡は保存活用計画の基礎資料作成を進め令和11年度の計画策定を目指すとした。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2086",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "永田健一朗",
-      "faction": "おやま創生会",
-      "topics": [
-        "おーバスの利便性向上",
-        "産前産後ヘルパー等派遣事業",
-        "幼児教育・保育環境の充実",
-        "不登校児童生徒支援"
-      ],
-      "answer_summary": "おーバス回送便の実車化は有効な手段の一つとして検討を進めると答弁。特別な支援を要する2号園児への補助は制度設計をしっかり行い引き続き検討するとした。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "関良平",
+      "member_name": "髙橋政則",
       "faction": null,
       "topics": [
-        "都市整備行政（空き家対策）",
-        "下水道行政",
-        "教育行政（部活動遠征の送迎・小山祇園祭屋台の保存と文化財の啓発活動）",
-        "理財行政（PFI制度の今後の見通し）"
-      ],
-      "answer_summary": "小山祇園祭屋台は保管環境改善の支援を実施し、歴ナビ講演会で啓発する準備を進めていると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "荒川美代子",
-      "faction": null,
-      "topics": [
-        "下水道行政",
-        "自転車の交通反則通告制度（青切符）",
-        "子育て支援（低出生体重児への搾乳機や母乳パック費用の助成）"
-      ],
-      "answer_summary": "搾乳機等の費用助成は国の動向や他自治体の状況を注視し調査研究すると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "土方美代",
-      "faction": null,
-      "topics": [
-        "野良猫問題",
-        "市営住宅（目的外使用）",
-        "上下水道管路の老朽化に伴う検査・管理方法",
-        "大雨時の道路の冠水"
-      ],
-      "answer_summary": "市営住宅の目的外使用は定期的な見回り強化と注意喚起で適正管理に努めると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "佐藤忠博",
-      "faction": null,
-      "topics": [
-        "総務行政（耳で聴くハザードマップ・行政DX・指定避難所の運営改善と防災DX）"
-      ],
-      "answer_summary": "マイナンバーカード活用の避難所受付は有効な手段として、先進事例を参考に紙の受付併用も含め検討すると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "大平拓史",
-      "faction": null,
-      "topics": [
-        "小山市の財政（中期財政収支見込みの公表・一般財源不足）",
-        "教育行政（奨学金制度・学校給食）",
-        "中小企業支援",
-        "河川管理（石ノ上河川敷の環境改善）"
-      ],
-      "answer_summary": "一般財源不足は財政調整基金等を有効活用し、歳入規模に見合った歳出規模へ事業の優先順位設定と進度調整を行うと答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "平野正敏",
-      "faction": null,
-      "topics": [
-        "生活保護行政",
-        "市内の産院・産科",
-        "庁舎内移動補助"
-      ],
-      "answer_summary": "新小山市民病院の産科再開に向け常勤産婦人科医確保等の取り組みを進め、市も支援を続けると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "大内晃子",
-      "faction": null,
-      "topics": [
-        "閉校跡地利活用",
-        "小山総合公園",
-        "コウノトリ",
-        "公共交通",
-        "福祉行政（重層的支援体制整備事業の進捗）"
-      ],
-      "answer_summary": "旧豊田北小学校跡地は民間需要が確認できたため公募型プロポーザル実施に向け事業を進めると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "廣瀬武蔵",
-      "faction": null,
-      "topics": [
-        "教育行政 こどもの睡眠",
-        "生涯スポーツ行政 おやま春マラソン",
-        "産業観光行政 （仮称）小山コイン"
-      ],
-      "answer_summary": "こどもの睡眠推進条例は国の動向や先進事例を注視し調査研究すると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石川敦子",
-      "faction": null,
-      "topics": [
-        "学校給食",
-        "子育て支援（共同親権制度に伴う市の支援体制）",
-        "有害鳥獣対策",
-        "扶桑グラウンド"
-      ],
-      "answer_summary": "扶桑グラウンドは利用者の意見を伺い修繕を検討し、屋根付きベンチ・応援席の設置も検討すると答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "鶴見貴弘",
-      "faction": null,
-      "topics": [
-        "減税（法人市民税均等割の超過課税分の減税・入湯税の廃止）",
-        "教育行政"
-      ],
-      "answer_summary": "法人市民税超過課税の見直しは代替財源が確保できるまで段階的な減税も当面困難と答弁。",
-      "notice_only": false,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "森田晃吉",
-      "faction": "自民未来塾",
-      "topics": [
-        "決算（令和7年度決算の特徴）",
-        "公園整備（城山公園・小山運動公園トイレの洋式化）",
-        "産業観光行政「第74回小山の花火」",
-        "災害対策（災害用移動式トイレカー導入）",
-        "福祉行政（視覚障がい者政策）",
-        "教育行政（給食調理場）"
+        "自衛隊入隊者に対する報償について",
+        "会計年度任用職員の実態について",
+        "道路脇の樹木や街路樹の管理について",
+        "物価高騰や資材不足の対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2086",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "永山廣美",
+      "faction": null,
+      "topics": [
+        "過去の答弁におけるその後の経過について",
+        "要望書の取扱いについて",
+        "分譲住宅地造成や産業団地誘致について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2145",
       "sort_order": 1
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "細野大樹",
-      "faction": "市政会",
+      "session_id": "r8-september",
+      "member_name": "山口幸佑",
+      "faction": null,
       "topics": [
-        "今後の公共施設整備",
-        "消防団及び自主防災会",
-        "水道事業",
-        "横断歩道・押ボタン式信号の減少",
-        "適正服薬の推進",
-        "史跡への歴史看板の設置"
+        "保健福祉センター周辺の安全確保と環境改善について",
+        "実効性ある防災体制の構築と避難支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2145",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "大内晃子",
-      "faction": "市民派21",
+      "session_id": "r8-september",
+      "member_name": "石井豊",
+      "faction": null,
       "topics": [
-        "全国オーガニック給食フォーラム",
-        "こども政策",
-        "福祉行政（医療的ケア児の支援・小山市すこやか長寿プラン）",
-        "市民協働",
-        "道路行政（横倉地内における大雨時の冠水対策）"
+        "田んぼダム導入推進について",
+        "一級町道市塙田野辺線道路改良について",
+        "市貝町認知症と共に生きるまちづくり条例について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2145",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "荒川美代子",
-      "faction": "公明党議員会",
+      "session_id": "r8-september",
+      "member_name": "髙橋政則",
+      "faction": null,
       "topics": [
-        "地区防災計画",
-        "高齢者支援",
-        "こども性暴力防止法",
-        "マイナ保険証",
-        "カスタマーハラスメント対策"
+        "台風被害の対応及び備えについて",
+        "中学校の各種募金の集金方法及び支出内容について",
+        "訪問介護の問題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2145",
       "sort_order": 4
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "苅部勉",
-      "faction": "おやま創生会",
+      "session_id": "r8-december",
+      "member_name": "荒井和一",
+      "faction": null,
       "topics": [
-        "城山公園",
-        "農政関連",
-        "防災・安全安心",
-        "小山駅東口喫煙所"
+        "未来への経営戦略について",
+        "観光を活用した交流人口拡大戦略について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "豊田功",
+      "faction": null,
+      "topics": [
+        "町道の整備について",
+        "福祉センター周辺の整備について",
+        "市塙日枝神社脇の踏切整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "山口幸佑",
+      "faction": null,
+      "topics": [
+        "市塙認定こども園閉園方針について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "永山廣美",
+      "faction": null,
+      "topics": [
+        "町政懇談会について",
+        "補助金、助成金の利用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "髙橋政則",
+      "faction": null,
+      "topics": [
+        "町の農業発展について",
+        "会計年度任用職員の環境向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
       "sort_order": 5
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "植村一",
+      "session_id": "r8-december",
+      "member_name": "小沢岩夫",
       "faction": null,
       "topics": [
-        "駅東公園の再整備",
-        "下水道用マンホール蓋の計画的維持管理",
-        "中小企業支援策における「企業ドクター」制度の推進"
+        "町職員の防災意識の向上について",
+        "データセンターの誘致について",
+        "不正アクセス問題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/2192",
       "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "篠﨑佳之",
-      "faction": null,
-      "topics": [
-        "教育行政（小山市学校適正配置・小規模特認校・学校跡地の活用）",
-        "土木行政（乙女大橋の整備進捗・東西道路の延伸）",
-        "公共用地内の樹木",
-        "渡良瀬遊水地関連事業"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "佐藤忠博",
-      "faction": null,
-      "topics": [
-        "総務行政（災害時における人的受援体制・指定避難所外における避難者への支援体制）",
-        "建設水道行政（雨水流出抑制・雨庭の導入）",
-        "市民生活行政（公共トイレ協力店制度）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "平野正敏",
-      "faction": null,
-      "topics": [
-        "思川開発事業",
-        "教育行政（教材・学用品の保護者負担・不登校児童・生徒）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "島朋幸",
-      "faction": null,
-      "topics": [
-        "給付金事務等の効率化",
-        "ふるさと納税",
-        "マインクラフトを活用したまちづくりイベント",
-        "小山市看護師等就業奨励金交付制度"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "直井一博",
-      "faction": null,
-      "topics": [
-        "第9次小山市総合計画",
-        "福祉行政（重層的支援体制整備事業の取り組み）",
-        "熱中症対策",
-        "防災行政"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "永田健一朗",
-      "faction": null,
-      "topics": [
-        "民生委員の選任",
-        "学校屋内運動場床面の滑り防止対策",
-        "こども性暴力防止法への対応"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "鶴見貴弘",
-      "faction": null,
-      "topics": [
-        "教育行政（平和学習・社会体験学習・歴史教育・小山中等教育学校・博学連携事業）",
-        "減税と税の使途"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1788151250_doc_570_0.pdf",
-      "sort_order": 13
     }
   ],
   "councilors": [
     {
-      "name": "鶴見貴弘",
-      "faction": null,
-      "role": null,
       "seat_number": 1,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "name": "髙橋政則",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "廣瀬武蔵",
-      "faction": "自民未来塾",
-      "role": null,
       "seat_number": 2,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "name": "山口幸佑",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "永田健一朗",
-      "faction": "おやま創生会",
-      "role": null,
       "seat_number": 3,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "name": "荒井和一",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "直井一博",
-      "faction": "市民派21",
-      "role": null,
-      "seat_number": 4,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "島朋幸",
-      "faction": "市政会",
-      "role": null,
       "seat_number": 5,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "石川敦子",
-      "faction": "市民派21",
-      "role": null,
-      "seat_number": 6,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "大内晃子",
-      "faction": "市民派21",
-      "role": null,
-      "seat_number": 7,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "平野正敏",
-      "faction": null,
-      "role": null,
-      "seat_number": 8,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "細野大樹",
-      "faction": "市政会",
-      "role": null,
-      "seat_number": 9,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "大平拓史",
-      "faction": null,
-      "role": null,
-      "seat_number": 10,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "渡辺一男",
-      "faction": "市政会",
+      "name": "石井豊",
       "role": "副議長",
-      "seat_number": 11,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "佐藤忠博",
       "faction": null,
-      "role": null,
-      "seat_number": 12,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "高橋栄",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 13,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "嶋田積男",
-      "faction": "市政会",
-      "role": null,
-      "seat_number": 14,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "土方美代",
+      "seat_number": 6,
+      "name": "豊田功",
+      "role": "議員",
       "faction": null,
-      "role": null,
-      "seat_number": 15,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "荒井覚",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 16,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "橋本守行",
-      "faction": "市政会",
-      "role": null,
-      "seat_number": 17,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "篠﨑佳之",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 18,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "森田晃吉",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 19,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "植村一",
-      "faction": "市政会",
-      "role": null,
-      "seat_number": 20,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "苅部勉",
-      "faction": "おやま創生会",
-      "role": null,
-      "seat_number": 21,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
-    },
-    {
-      "name": "福田幸平",
-      "faction": "自民未来塾",
+      "seat_number": 7,
+      "name": "園部弘子",
       "role": "議長",
-      "seat_number": 22,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "小林英恵",
-      "faction": "市政会",
-      "role": null,
-      "seat_number": 23,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "seat_number": 8,
+      "name": "小沢岩夫",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "福田洋一",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 24,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "seat_number": 9,
+      "name": "川堀哲男",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "山野井孝",
-      "faction": "市民派21",
-      "role": null,
-      "seat_number": 25,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "seat_number": 10,
+      "name": "永山廣美",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "荒川美代子",
-      "faction": "公明党議員会",
-      "role": null,
-      "seat_number": 26,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "seat_number": 11,
+      "name": "髙徳義男",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     },
     {
-      "name": "関良平",
-      "faction": "自民未来塾",
-      "role": null,
-      "seat_number": 27,
-      "source_url": "https://www.city.oyama.tochigi.jp/data/doc/1784696226_doc_570_0.pdf"
+      "seat_number": 12,
+      "name": "小泉栄一",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
+    },
+    {
+      "seat_number": 13,
+      "name": "山川英男",
+      "role": "議員",
+      "faction": null,
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/865"
     }
   ]
 }
