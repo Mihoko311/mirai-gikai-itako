@@ -1,52 +1,496 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年6月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.higashishirakawa.gifu.jp/",
-      "sort_order": 1,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。東白川村公式ホームページは2026年12月28日時点でセキュリティ調査および対応のため一時停止しメンテナンス中（復旧見込み未定）と表示されており、村議会の議案・議決結果・一般質問・議員名簿などの公式資料を確認できませんでした。そのためこの会期の議案と一般質問はまだ収録できていません（収録済み分のみの表示です）。公式ホームページの復旧後に公式資料で確認し、全議案と全議員の一般質問を収録します。議員別賛否の公表有無も公式資料で未確認のため、賛否表は作っていません。 2026年12月28日11時台に再確認した際も同じメンテナンス表示でした。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年9月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.higashishirakawa.gifu.jp/",
-      "sort_order": 2,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。東白川村公式ホームページは2026年12月28日時点でセキュリティ調査および対応のため一時停止しメンテナンス中（復旧見込み未定）と表示されており、村議会の議案・議決結果・一般質問・議員名簿などの公式資料を確認できませんでした。そのためこの会期の議案と一般質問はまだ収録できていません（収録済み分のみの表示です）。公式ホームページの復旧後に公式資料で確認し、全議案と全議員の一般質問を収録します。議員別賛否の公表有無も公式資料で未確認のため、賛否表は作っていません。 2026年12月28日11時台に再確認した際も同じメンテナンス表示でした。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.higashishirakawa.gifu.jp/",
-      "sort_order": 3,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。東白川村公式ホームページは2026年12月28日時点でセキュリティ調査および対応のため一時停止しメンテナンス中（復旧見込み未定）と表示されており、村議会の議案・議決結果・一般質問・議員名簿などの公式資料を確認できませんでした。そのためこの会期の議案と一般質問はまだ収録できていません（収録済み分のみの表示です）。公式ホームページの復旧後に公式資料で確認し、全議案と全議員の一般質問を収録します。議員別賛否の公表有無も公式資料で未確認のため、賛否表は作っていません。 2026年12月28日11時台に再確認した際も同じメンテナンス表示でした。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会（開催予定）",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.vill.higashishirakawa.gifu.jp/",
-      "sort_order": 4,
-      "summary": "令和8年度の流れ：6月定例会、9月定例会、12月定例会と続き、令和9年3月定例会が開催予定です。開催日程と議案は公式サイトで確認でき次第掲載します。東白川村公式ホームページは2026年12月28日時点でセキュリティ調査および対応のため一時停止しメンテナンス中（復旧見込み未定）と表示されており、村議会の議案・議決結果・一般質問・議員名簿などの公式資料を確認できませんでした。そのためこの会期の議案と一般質問はまだ収録できていません（収録済み分のみの表示です）。公式ホームページの復旧後に公式資料で確認し、全議案と全議員の一般質問を収録します。議員別賛否の公表有無も公式資料で未確認のため、賛否表は作っていません。 2026年12月28日11時台に再確認した際も同じメンテナンス表示でした。"
-    }
-  ],
-  "bills": [],
-  "bill_contents": [],
-  "general_questions": [],
-  "councilors": []
+ "sessions": [
+  {
+   "id": "r8-rinji3",
+   "name": "令和8年第3回白川村議会臨時会",
+   "kind": "臨時会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "sort_order": 1,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 第3回臨時会は、令和8年第2回臨時会（3月30日、令和7年度）と第4回臨時会（7月22日）の回次、および議案番号が第2回臨時会の40号から6月定例会の42号へ飛んでいることから存在がうかがえますが、日程・議案一覧は公式サイトで未確認のため、議案は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回白川村議会定例会（6月定例会）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "sort_order": 2,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 6月定例会では6月18日に議案42〜47号と発議2・3号、6月25日に議案48号が議決され、同日に一般質問6人が行われました。議案等9件を収録し、全件原案可決です。一般質問の答弁要旨は、確認できた議会だより最新号（第51号、令和7年9月定例会分）より後の号が公式サイトで未確認のため、通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
+  },
+  {
+   "id": "r8-july-extra",
+   "name": "令和8年第4回白川村議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-07-22",
+   "ends_on": "2026-07-22",
+   "status": "held",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "sort_order": 3,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 7月22日の臨時会では工事請負契約2件と一般会計補正予算（第2号）の計3件が原案可決されました。議員別賛否は公式サイトで公表されていません。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回白川村議会定例会（9月定例会）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 4,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 9月定例会では9月17日に一般質問6人が行われました。上程議案一覧は公式サイトで未確認のため議案は収録できておらず（収録済み分のみ）、一般質問は答弁要旨が未確認のため通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年第4回白川村議会定例会（12月定例会）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf",
+   "sort_order": 5,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 定例会は3月・6月・9月・12月に開催されます（議会だより第51号）。12月定例会の上程議案一覧・一般質問通告は公式サイトで未確認のため、議案・質問は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月白川村議会定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf",
+   "sort_order": 6,
+   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 令和9年3月定例会は開催予定としてのみ掲載し、日程・議案・質問者は未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "shirakawa-go-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "白川村農業委員会委員の任命につき同意を求めることについて",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "shirakawa-go-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "白川村税条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "shirakawa-go-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "令和８年度白川村一般会計補正予算（第１号）について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "shirakawa-go-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "令和８年度白川村国民健康保険特別会計補正予算（第１号）について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "shirakawa-go-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "令和８年度白川村介護保険特別会計補正予算（第１号）について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "shirakawa-go-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "村有財産の売却について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "shirakawa-go-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "shirakawa-go-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "白川村議会議員の請負の状況に関する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "shirakawa-go-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "発議第3号",
+   "kind": "発議",
+   "title": "白川村議会会議規則の一部を改正する規則について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "shirakawa-go-r8-july-extra-01",
+   "session_id": "r8-july-extra",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "shirakawa-go-r8-july-extra-02",
+   "session_id": "r8-july-extra",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "shirakawa-go-r8-july-extra-03",
+   "session_id": "r8-july-extra",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和８年度白川村一般会計補正予算（第２号）について",
+   "result": "原案可決",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "shirakawa-go-r8-june-01",
+   "level": "normal",
+   "summary": "「白川村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「白川村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-02",
+   "level": "normal",
+   "summary": "「白川村税条例の一部を改正する条例について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「白川村税条例の一部を改正する条例について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-03",
+   "level": "normal",
+   "summary": "「令和８年度白川村一般会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度白川村一般会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-04",
+   "level": "normal",
+   "summary": "「令和８年度白川村国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度白川村国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-05",
+   "level": "normal",
+   "summary": "「令和８年度白川村介護保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度白川村介護保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-06",
+   "level": "normal",
+   "summary": "「村有財産の売却について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「村有財産の売却について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-07",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「工事請負契約の締結について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-08",
+   "level": "normal",
+   "summary": "「白川村議会議員の請負の状況に関する条例の制定について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第2号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「白川村議会議員の請負の状況に関する条例の制定について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第2号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-june-09",
+   "level": "normal",
+   "summary": "「白川村議会会議規則の一部を改正する規則について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「白川村議会会議規則の一部を改正する規則について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-july-extra-01",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-july-extra-02",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+  },
+  {
+   "bill_id": "shirakawa-go-r8-july-extra-03",
+   "level": "normal",
+   "summary": "「令和８年度白川村一般会計補正予算（第２号）について」は、令和8年第4回白川村議会臨時会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "body": "「令和８年度白川村一般会計補正予算（第２号）について」は、令和8年第4回白川村議会臨時会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "坂本正代",
+   "faction": null,
+   "topics": [
+    "用水路の安全対策について",
+    "ナフサ不足で村政に影響はあるか"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "大田貢",
+   "faction": null,
+   "topics": [
+    "ふるさと文化財の森について",
+    "白川郷学園部活動について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "川田一浩",
+   "faction": null,
+   "topics": [
+    "村民への給付制度の拡充支援について",
+    "酒蔵の建設支援の実態と酒米の生産供給について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "平田律代",
+   "faction": null,
+   "topics": [
+    "在宅高齢者の見守りネットワークの構築にむけて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "大田忠広",
+   "faction": null,
+   "topics": [
+    "防犯カメラの設置について",
+    "消防団員の減について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "宮部俊典",
+   "faction": null,
+   "topics": [
+    "熊対策問題について",
+    "シビック・プライド推進について",
+    "白川村過疎地域持続的発展計画書について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "大田貢",
+   "faction": null,
+   "topics": [
+    "世界遺産白川郷地内への渋滞対策と白川橋歩道整備ついて",
+    "成原村長の今後の進退について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "川田一浩",
+   "faction": null,
+   "topics": [
+    "せせらぎ駐車場大型バスの予約制に伴う管理運営について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "坂本正代",
+   "faction": null,
+   "topics": [
+    "災害時における避難所の整備と運営について",
+    "災害時におけるドローンの活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "平田律代",
+   "faction": null,
+   "topics": [
+    "金利上昇・物価高の中で、村民所得と暮らしを守る白川村の「稼ぐ力」について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "大田忠広",
+   "faction": null,
+   "topics": [
+    "豪雪災害や土砂災害に対する対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "宮部俊典",
+   "faction": null,
+   "topics": [
+    "防犯に対する強い意識について",
+    "ネットリテラシー教育について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "sort_order": 6
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "森崎敏克",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "宮部俊典",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "大田貢",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "坂本正代",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "川田一浩",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "平田律代",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "大田忠広",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+  }
+ ]
 }
