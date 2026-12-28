@@ -5,7 +5,7 @@ import type { SiteData } from "./types";
 // 本番はNeon前提。DATABASE_URL（Vercel環境変数のみ）が未設定のローカルでは
 // 同梱seedデータで表示するフォールバックを使う。接続文字列はコードに書かない。
 // Neon無料プランのプロジェクト上限のため、既存Neonプロジェクトに相乗りし、
-// 自治体ごとのスキーマ（ichikai）にデータを置く（2026-12-24ユーザー選択）。
+// 自治体ごとのスキーマ（mashiko）にデータを置く（2026-12-24ユーザー選択）。
 const SCHEMA = "shirakawa_go";
 
 export async function getSiteData(): Promise<SiteData> {
