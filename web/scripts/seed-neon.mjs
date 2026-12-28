@@ -1,7 +1,7 @@
 // Neonへseed.jsonを投入する。DATABASE_URLは実行環境の環境変数で渡す（コード・チャットに書かない）。
 // 詳しい版（bill_contents level='detailed'）の週次追加も、seed.jsonへ追加して同じ経路で投入する。
 // Neon無料プランのプロジェクト上限のため、既存Neonプロジェクトに相乗りし、
-// 自治体ごとのスキーマ（nasu）にデータを置く（2026-12-24ユーザー選択）。
+// 自治体ごとのスキーマ（kaminokawa）にデータを置く（2026-12-24ユーザー選択）。
 import { readFile } from "node:fs/promises";
 import { neon } from "@neondatabase/serverless";
 
