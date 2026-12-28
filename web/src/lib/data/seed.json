@@ -1,496 +1,2040 @@
 {
  "sessions": [
   {
-   "id": "r8-rinji3",
-   "name": "令和8年第3回白川村議会臨時会",
-   "kind": "臨時会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
-   "sort_order": 1,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 第3回臨時会は、令和8年第2回臨時会（3月30日、令和7年度）と第4回臨時会（7月22日）の回次、および議案番号が第2回臨時会の40号から6月定例会の42号へ飛んでいることから存在がうかがえますが、日程・議案一覧は公式サイトで未確認のため、議案は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回白川村議会定例会（6月定例会）",
+   "id": "r8-3-june",
+   "name": "令和8年第3回那須町議会定例会（6月定例会）",
    "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-10",
    "status": "held",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
-   "sort_order": 2,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 6月定例会では6月18日に議案42〜47号と発議2・3号、6月25日に議案48号が議決され、同日に一般質問6人が行われました。議案等9件を収録し、全件原案可決です。一般質問の答弁要旨は、確認できた議会だより最新号（第51号、令和7年9月定例会分）より後の号が公式サイトで未確認のため、通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8c5d78b2.pdf",
+   "sort_order": 1,
+   "summary": "令和8年度の流れ：6月定例会（令和8年第3回定例会、6月1日～10日）、7月臨時会（第4回臨時会、7月22日）、9月定例会（第5回定例会、8月31日～9月14日）、12月定例会（第6回定例会、11月30日～12月10日）と続き、令和9年3月定例会が開催予定です。 6月定例会では報告5件、議案第1～23号（追加議案含む）と栃木県後期高齢者医療広域連合議会議員の選挙が上程され、議案は専決処分の承認・農業委員会委員の任命同意など全件原案どおり承認・同意・可決されました（一般会計補正予算第1号のみ賛成多数、他は全員賛成）。一般質問は6月3日に4人が行いました。答弁要旨は、なすまち議会だより181号（令和8年8月1日発行）に掲載済みですが、公式PDFのフォント欠落により本文を読み取れないため目視転記待ちです。議員別賛否は議決結果PDFでは全員賛成・賛成多数の別のみ公表されています。"
   },
   {
-   "id": "r8-july-extra",
-   "name": "令和8年第4回白川村議会臨時会",
+   "id": "r8-4-july-extra",
+   "name": "令和8年第4回那須町議会臨時会",
    "kind": "臨時会",
    "starts_on": "2026-07-22",
    "ends_on": "2026-07-22",
    "status": "held",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "source_url": "https://www.town.nasu.lg.jp/0290/info-0000004595-1.html",
+   "sort_order": 2,
+   "summary": "令和8年度の流れ：6月定例会（令和8年第3回定例会、6月1日～10日）、7月臨時会（第4回臨時会、7月22日）、9月定例会（第5回定例会、8月31日～9月14日）、12月定例会（第6回定例会、11月30日～12月10日）と続き、令和9年3月定例会が開催予定です。 7月22日の臨時会では議案第1～4号が審議され、専決処分と固定資産評価審査委員会委員の選任は原案承認（全員賛成）、工事請負契約の変更2件は原案可決（賛成多数）となりました。一般質問はありません。議員別賛否は議決結果PDFでは全員賛成・賛成多数の別のみ公表されています。"
+  },
+  {
+   "id": "r8-5-september",
+   "name": "令和8年第5回那須町議会定例会（9月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-08-31",
+   "ends_on": "2026-09-14",
+   "status": "held",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14b46d689.pdf",
    "sort_order": 3,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 7月22日の臨時会では工事請負契約2件と一般会計補正予算（第2号）の計3件が原案可決されました。議員別賛否は公式サイトで公表されていません。"
+   "summary": "令和8年度の流れ：6月定例会（令和8年第3回定例会、6月1日～10日）、7月臨時会（第4回臨時会、7月22日）、9月定例会（第5回定例会、8月31日～9月14日）、12月定例会（第6回定例会、11月30日～12月10日）と続き、令和9年3月定例会が開催予定です。 9月定例会では報告5件、議案第1～27号（追加議案含む）と議員案第1号（決算審査特別委員会の設置）が上程され、全件原案どおり同意・可決・認定されました（水道・下水道条例改正、工事請負契約の変更、一般会計・後期高齢者医療・水道事業の決算認定は賛成多数、他は全員賛成）。一般質問は9月2日に5人、9月3日に2人の計7人が行いました。答弁要旨は、なすまち議会だより182号（令和8年11月1日発行）に掲載済みですが、公式PDFのフォント欠落により本文を読み取れないため目視転記待ちです。議員別賛否は議決結果PDFでは全員賛成・賛成多数の別のみ公表されています。"
   },
   {
-   "id": "r8-september",
-   "name": "令和8年第3回白川村議会定例会（9月定例会）",
+   "id": "r8-6-december",
+   "name": "令和8年第6回那須町議会定例会（12月定例会）",
    "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
+   "starts_on": "2026-11-30",
+   "ends_on": "2026-12-10",
    "status": "held",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f242ba8d8.pdf",
    "sort_order": 4,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 9月定例会では9月17日に一般質問6人が行われました。上程議案一覧は公式サイトで未確認のため議案は収録できておらず（収録済み分のみ）、一般質問は答弁要旨が未確認のため通告段階として収録しています。議員別賛否は公式サイトで公表されていません。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回白川村議会定例会（12月定例会）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf",
-   "sort_order": 5,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 定例会は3月・6月・9月・12月に開催されます（議会だより第51号）。12月定例会の上程議案一覧・一般質問通告は公式サイトで未確認のため、議案・質問は収録できていません（収録済み分のみ）。議員別賛否は公式サイトで公表されていません。"
+   "summary": "令和8年度の流れ：6月定例会（令和8年第3回定例会、6月1日～10日）、7月臨時会（第4回臨時会、7月22日）、9月定例会（第5回定例会、8月31日～9月14日）、12月定例会（第6回定例会、11月30日～12月10日）と続き、令和9年3月定例会が開催予定です。 12月定例会では報告4件、議案第1～19号（追加議案含む）と陳情2件が上程されました。議決結果は公式サイトの議会開催結果に未掲載のため、各議案・陳情の結果は公式サイトで未公表として収録しています。一般質問は12月2日に5人、12月3日に2人の計7人が通告しており、答弁要旨を載せる議会だより次号は未発行のため通告段階として収録しています。"
   },
   {
    "id": "r9-march",
-   "name": "令和9年3月白川村議会定例会",
+   "name": "令和9年3月那須町議会定例会",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf",
-   "sort_order": 6,
-   "summary": "令和8年度の流れ：6月定例会（第2回定例会）、7月臨時会（第4回臨時会）、9月定例会（第3回定例会）、12月定例会（第4回定例会）と続き、令和9年3月定例会が開催予定です。なお回次の並びから第3回臨時会の存在がうかがえますが、その日程・議案は公式資料で未確認です。 令和9年3月定例会は開催予定としてのみ掲載し、日程・議案・質問者は未公表です。"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d2d096308.pdf",
+   "sort_order": 5,
+   "summary": "令和8年度の流れ：6月定例会（令和8年第3回定例会、6月1日～10日）、7月臨時会（第4回臨時会、7月22日）、9月定例会（第5回定例会、8月31日～9月14日）、12月定例会（第6回定例会、11月30日～12月10日）と続き、令和9年3月定例会が開催予定です。 令和9年3月定例会は、令和8年3月18日の議会運営委員会会議録（要点記録）で予算審査特別委員会の日程が協議されており、開催予定としてのみ掲載します。会期日程・議案・質問者は未公表です。なお町議会議員選挙の投票日は令和9年2月14日と公表されています。"
   }
  ],
  "bills": [
   {
-   "id": "shirakawa-go-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "白川村農業委員会委員の任命につき同意を求めることについて",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-01",
+   "session_id": "r8-3-june",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和7年度那須町一般会計繰越明許費繰越計算書について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "shirakawa-go-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "白川村税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-02",
+   "session_id": "r8-3-june",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和7年度那須町水道事業会計予算繰越計算書について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "shirakawa-go-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "令和８年度白川村一般会計補正予算（第１号）について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-03",
+   "session_id": "r8-3-june",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "令和7年度那須町下水道事業会計予算繰越計算書について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "shirakawa-go-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "令和８年度白川村国民健康保険特別会計補正予算（第１号）について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-04",
+   "session_id": "r8-3-june",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "那須未来株式会社の経営状況の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "shirakawa-go-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "令和８年度白川村介護保険特別会計補正予算（第１号）について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-05",
+   "session_id": "r8-3-june",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "一般財団法人那須町農業公社の経営状況の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "shirakawa-go-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第47号",
+   "id": "nasu-r8-3-june-06",
+   "session_id": "r8-3-june",
+   "number_label": "議案第1号",
    "kind": "議案",
-   "title": "村有財産の売却について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "title": "那須町税条例の一部を改正する条例の専決処分について",
+   "result": "原案承認（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "shirakawa-go-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第48号",
+   "id": "nasu-r8-3-june-07",
+   "session_id": "r8-3-june",
+   "number_label": "議案第2号",
    "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "title": "那須町国民健康保険税条例の一部を改正する条例の専決処分について",
+   "result": "原案承認（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "shirakawa-go-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "白川村議会議員の請負の状況に関する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-08",
+   "session_id": "r8-3-june",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "令和7年度那須町一般会計補正予算（第10号）の専決処分について",
+   "result": "原案承認（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "shirakawa-go-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "発議第3号",
-   "kind": "発議",
-   "title": "白川村議会会議規則の一部を改正する規則について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf",
+   "id": "nasu-r8-3-june-09",
+   "session_id": "r8-3-june",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "shirakawa-go-r8-july-extra-01",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第49号",
+   "id": "nasu-r8-3-june-10",
+   "session_id": "r8-3-june",
+   "number_label": "議案第5号",
    "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nasu-r8-3-june-11",
+   "session_id": "r8-3-june",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nasu-r8-3-june-12",
+   "session_id": "r8-3-june",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nasu-r8-3-june-13",
+   "session_id": "r8-3-june",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nasu-r8-3-june-14",
+   "session_id": "r8-3-june",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nasu-r8-3-june-15",
+   "session_id": "r8-3-june",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nasu-r8-3-june-16",
+   "session_id": "r8-3-june",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "nasu-r8-3-june-17",
+   "session_id": "r8-3-june",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "nasu-r8-3-june-18",
+   "session_id": "r8-3-june",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "nasu-r8-3-june-19",
+   "session_id": "r8-3-june",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "nasu-r8-3-june-20",
+   "session_id": "r8-3-june",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "nasu-r8-3-june-21",
+   "session_id": "r8-3-june",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "那須町行政手続条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "nasu-r8-3-june-22",
+   "session_id": "r8-3-june",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "那須町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "nasu-r8-3-june-23",
+   "session_id": "r8-3-june",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "那須町障害者地域活動支援センターの設置、管理及び使用料に関する条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "nasu-r8-3-june-24",
+   "session_id": "r8-3-june",
+   "number_label": "議案第19号",
+   "kind": "議案",
+   "title": "室野井辺地総合整備計画及び大沢辺地総合整備計画の策定について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "nasu-r8-3-june-25",
+   "session_id": "r8-3-june",
+   "number_label": "議案第20号",
+   "kind": "議案",
+   "title": "町有財産の処分について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "nasu-r8-3-june-26",
+   "session_id": "r8-3-june",
+   "number_label": "議案第21号",
+   "kind": "議案",
+   "title": "令和8年度那須町一般会計補正予算（第1号）について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "nasu-r8-3-june-27",
+   "session_id": "r8-3-june",
+   "number_label": "議案第22号",
+   "kind": "議案",
+   "title": "令和8年度那須町水道事業会計補正予算（第1号）について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "nasu-r8-3-june-28",
+   "session_id": "r8-3-june",
+   "number_label": "【追加議案】議案第23号",
+   "kind": "議案",
+   "title": "町有財産の取得について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "nasu-r8-3-june-29",
+   "session_id": "r8-3-june",
+   "number_label": "日程第30号",
+   "kind": "選挙",
+   "title": "栃木県後期高齢者医療広域連合議会議員の選挙について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8eff3d6e.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "nasu-r8-4-july-extra-01",
+   "session_id": "r8-4-july-extra",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "室野井辺地総合整備計画及び大沢辺地総合整備計画の専決処分について",
+   "result": "原案承認（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "shirakawa-go-r8-july-extra-02",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第50号",
+   "id": "nasu-r8-4-july-extra-02",
+   "session_id": "r8-4-july-extra",
+   "number_label": "議案第2号",
    "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "title": "固定資産評価審査委員会委員の選任について",
+   "result": "原案承認（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "shirakawa-go-r8-july-extra-03",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第51号",
+   "id": "nasu-r8-4-july-extra-03",
+   "session_id": "r8-4-july-extra",
+   "number_label": "議案第3号",
    "kind": "議案",
-   "title": "令和８年度白川村一般会計補正予算（第２号）について",
-   "result": "原案可決",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf",
+   "title": "工事請負契約の変更について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf",
    "source_is_pdf": true,
    "sort_order": 3
+  },
+  {
+   "id": "nasu-r8-4-july-extra-04",
+   "session_id": "r8-4-july-extra",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nasu-r8-5-september-01",
+   "session_id": "r8-5-september",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nasu-r8-5-september-02",
+   "session_id": "r8-5-september",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "nasu-r8-5-september-03",
+   "session_id": "r8-5-september",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "nasu-r8-5-september-04",
+   "session_id": "r8-5-september",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nasu-r8-5-september-05",
+   "session_id": "r8-5-september",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "nasu-r8-5-september-06",
+   "session_id": "r8-5-september",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "監査委員の選任について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "nasu-r8-5-september-07",
+   "session_id": "r8-5-september",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "教育委員会教育長の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "nasu-r8-5-september-08",
+   "session_id": "r8-5-september",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "教育委員会委員の任命について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "nasu-r8-5-september-09",
+   "session_id": "r8-5-september",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "固定資産評価審査委員会委員の選任について",
+   "result": "原案同意（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "nasu-r8-5-september-10",
+   "session_id": "r8-5-september",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "那須町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nasu-r8-5-september-11",
+   "session_id": "r8-5-september",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "那須町住宅整備基金条例の制定について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nasu-r8-5-september-12",
+   "session_id": "r8-5-september",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "那須町税条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nasu-r8-5-september-13",
+   "session_id": "r8-5-september",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "那須町公民館条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nasu-r8-5-september-14",
+   "session_id": "r8-5-september",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "那須町保育園条例の一部を改正する条例について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nasu-r8-5-september-15",
+   "session_id": "r8-5-september",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "那須町水道給水条例の一部を改正する条例について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nasu-r8-5-september-16",
+   "session_id": "r8-5-september",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "那須町下水道条例の一部を改正する条例について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "nasu-r8-5-september-17",
+   "session_id": "r8-5-september",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "町有財産の取得について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "nasu-r8-5-september-18",
+   "session_id": "r8-5-september",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "町有財産の取得について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "nasu-r8-5-september-19",
+   "session_id": "r8-5-september",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "nasu-r8-5-september-20",
+   "session_id": "r8-5-september",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "nasu-r8-5-september-21",
+   "session_id": "r8-5-september",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "令和8年度那須町一般会計補正予算（第2号）について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "nasu-r8-5-september-22",
+   "session_id": "r8-5-september",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "令和8年度那須町国民健康保険特別会計補正予算（第1号）について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "nasu-r8-5-september-23",
+   "session_id": "r8-5-september",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "令和8年度那須町介護保険特別会計補正予算（第1号）について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "nasu-r8-5-september-24",
+   "session_id": "r8-5-september",
+   "number_label": "議案第19号",
+   "kind": "議案",
+   "title": "令和8年度那須町水道事業会計補正予算（第2号）について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "nasu-r8-5-september-25",
+   "session_id": "r8-5-september",
+   "number_label": "議員案第1号",
+   "kind": "議員案",
+   "title": "那須町決算審査特別委員会の設置について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "nasu-r8-5-september-26",
+   "session_id": "r8-5-september",
+   "number_label": "議案第20号",
+   "kind": "議案",
+   "title": "令和7年度那須町一般会計歳入歳出決算認定について",
+   "result": "原案認定（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "nasu-r8-5-september-27",
+   "session_id": "r8-5-september",
+   "number_label": "議案第21号",
+   "kind": "議案",
+   "title": "令和7年度国民健康保険特別会計歳入歳出決算認定について",
+   "result": "原案認定（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "nasu-r8-5-september-28",
+   "session_id": "r8-5-september",
+   "number_label": "議案第22号",
+   "kind": "議案",
+   "title": "令和7年度那須町後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "原案認定（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "nasu-r8-5-september-29",
+   "session_id": "r8-5-september",
+   "number_label": "議案第23号",
+   "kind": "議案",
+   "title": "令和7年度那須町介護保険特別会計歳入歳出決算認定について",
+   "result": "原案認定（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "nasu-r8-5-september-30",
+   "session_id": "r8-5-september",
+   "number_label": "議案第24号",
+   "kind": "議案",
+   "title": "令和7年度那須町水道事業会計剰余金の処分及び決算認定について",
+   "result": "原案認定（賛成多数）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "nasu-r8-5-september-31",
+   "session_id": "r8-5-september",
+   "number_label": "議案第25号",
+   "kind": "議案",
+   "title": "令和7年度那須町下水道事業会計決算認定について",
+   "result": "原案認定（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "nasu-r8-5-september-32",
+   "session_id": "r8-5-september",
+   "number_label": "【追加議案】議案第26号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "nasu-r8-5-september-33",
+   "session_id": "r8-5-september",
+   "number_label": "【追加議案】議案第27号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について",
+   "result": "原案可決（全員賛成）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "nasu-r8-6-december-01",
+   "session_id": "r8-6-december",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nasu-r8-6-december-02",
+   "session_id": "r8-6-december",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "nasu-r8-6-december-03",
+   "session_id": "r8-6-december",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "nasu-r8-6-december-04",
+   "session_id": "r8-6-december",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "町長の専決処分事項の指定に基づく専決処分の報告について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nasu-r8-6-december-05",
+   "session_id": "r8-6-december",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "町有財産の取得の変更の専決処分について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "nasu-r8-6-december-06",
+   "session_id": "r8-6-december",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "令和8年度那須町一般会計補正予算（第3号）の専決処分について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "nasu-r8-6-december-07",
+   "session_id": "r8-6-december",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "那須町教育長の職務に専念する義務の特例に関する条例の制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "nasu-r8-6-december-08",
+   "session_id": "r8-6-december",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "那須町教育長の勤務時間、休日及び休暇に関する条例の制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "nasu-r8-6-december-09",
+   "session_id": "r8-6-december",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "那須町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "nasu-r8-6-december-10",
+   "session_id": "r8-6-december",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "那須町介護保険財政調整基金の設置、管理及び処分に関する条例の一部を改正する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nasu-r8-6-december-11",
+   "session_id": "r8-6-december",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "那須町重度心身障害者医療費助成に関する条例の一部を改正する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nasu-r8-6-december-12",
+   "session_id": "r8-6-december",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "那須町指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nasu-r8-6-december-13",
+   "session_id": "r8-6-december",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "那須町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準等を定める条例等の一部を改正する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nasu-r8-6-december-14",
+   "session_id": "r8-6-december",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "那須町共同利用模範牧場設置、管理及び使用料条例等を廃止する条例について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nasu-r8-6-december-15",
+   "session_id": "r8-6-december",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "町有財産の無償譲渡について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nasu-r8-6-december-16",
+   "session_id": "r8-6-december",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "nasu-r8-6-december-17",
+   "session_id": "r8-6-december",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "nasu-r8-6-december-18",
+   "session_id": "r8-6-december",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "nasu-r8-6-december-19",
+   "session_id": "r8-6-december",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "令和8年度那須町一般会計補正予算（第4号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "nasu-r8-6-december-20",
+   "session_id": "r8-6-december",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "令和8年度那須町国民健康保険特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "nasu-r8-6-december-21",
+   "session_id": "r8-6-december",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "令和8年度那須町介護保険特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "nasu-r8-6-december-22",
+   "session_id": "r8-6-december",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "令和8年度那須町水道事業会計補正予算（第3号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "nasu-r8-6-december-23",
+   "session_id": "r8-6-december",
+   "number_label": "【追加議案】議案第19号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b28ab1ac4fe5.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "nasu-r8-6-december-24",
+   "session_id": "r8-6-december",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "非現業の職員の労働基準監督に関する陳情",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2837feab.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "nasu-r8-6-december-25",
+   "session_id": "r8-6-december",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "会計年度任用職員の勤務条件に関する陳情",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2837feab.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "shirakawa-go-r8-june-01",
+   "bill_id": "nasu-r8-3-june-01",
    "level": "normal",
-   "summary": "「白川村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「白川村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第42号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「令和7年度那須町一般会計繰越明許費繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町一般会計繰越明許費繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-02",
+   "bill_id": "nasu-r8-3-june-02",
    "level": "normal",
-   "summary": "「白川村税条例の一部を改正する条例について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「白川村税条例の一部を改正する条例について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第43号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「令和7年度那須町水道事業会計予算繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町水道事業会計予算繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-03",
+   "bill_id": "nasu-r8-3-june-03",
    "level": "normal",
-   "summary": "「令和８年度白川村一般会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和８年度白川村一般会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第44号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「令和7年度那須町下水道事業会計予算繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町下水道事業会計予算繰越計算書について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-04",
+   "bill_id": "nasu-r8-3-june-04",
    "level": "normal",
-   "summary": "「令和８年度白川村国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和８年度白川村国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第45号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「那須未来株式会社の経営状況の報告について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須未来株式会社の経営状況の報告について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-05",
+   "bill_id": "nasu-r8-3-june-05",
    "level": "normal",
-   "summary": "「令和８年度白川村介護保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和８年度白川村介護保険特別会計補正予算（第１号）について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第46号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「一般財団法人那須町農業公社の経営状況の報告について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第5号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「一般財団法人那須町農業公社の経営状況の報告について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に報告第5号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8cdbc1b6.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-06",
+   "bill_id": "nasu-r8-3-june-06",
    "level": "normal",
-   "summary": "「村有財産の売却について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「村有財産の売却について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第47号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「那須町税条例の一部を改正する条例の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町税条例の一部を改正する条例の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-07",
+   "bill_id": "nasu-r8-3-june-07",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に議案第48号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「那須町国民健康保険税条例の一部を改正する条例の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町国民健康保険税条例の一部を改正する条例の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-08",
+   "bill_id": "nasu-r8-3-june-08",
    "level": "normal",
-   "summary": "「白川村議会議員の請負の状況に関する条例の制定について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第2号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「白川村議会議員の請負の状況に関する条例の制定について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第2号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「令和7年度那須町一般会計補正予算（第10号）の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第3号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町一般会計補正予算（第10号）の専決処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第3号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-june-09",
+   "bill_id": "nasu-r8-3-june-09",
    "level": "normal",
-   "summary": "「白川村議会会議規則の一部を改正する規則について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「白川村議会会議規則の一部を改正する規則について」は、令和8年第2回白川村議会定例会（6月定例会）の公式資料に発議第3号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/20260625_gian.pdf"
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第4号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第4号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-july-extra-01",
+   "bill_id": "nasu-r8-3-june-10",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第5号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第5号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-july-extra-02",
+   "bill_id": "nasu-r8-3-june-11",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「工事請負契約の締結について」は、令和8年第4回白川村議会臨時会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第6号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第6号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
   },
   {
-   "bill_id": "shirakawa-go-r8-july-extra-03",
+   "bill_id": "nasu-r8-3-june-12",
    "level": "normal",
-   "summary": "「令和８年度白川村一般会計補正予算（第２号）について」は、令和8年第4回白川村議会臨時会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "body": "「令和８年度白川村一般会計補正予算（第２号）について」は、令和8年第4回白川村議会臨時会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。公式資料（白川村公式ホームページ）に基づきます。議員別賛否は公式サイトで公表されていません。",
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第7号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第7号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-13",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第8号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第8号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-14",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第9号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第9号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-15",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第10号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第10号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-16",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第11号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第11号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-17",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第12号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第12号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-18",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第13号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第13号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-19",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第14号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-20",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「農業委員会委員の任命について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第15号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-21",
+   "level": "normal",
+   "summary": "「那須町行政手続条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町行政手続条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-22",
+   "level": "normal",
+   "summary": "「那須町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-23",
+   "level": "normal",
+   "summary": "「那須町障害者地域活動支援センターの設置、管理及び使用料に関する条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町障害者地域活動支援センターの設置、管理及び使用料に関する条例の一部を改正する条例について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-24",
+   "level": "normal",
+   "summary": "「室野井辺地総合整備計画及び大沢辺地総合整備計画の策定について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「室野井辺地総合整備計画及び大沢辺地総合整備計画の策定について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-25",
+   "level": "normal",
+   "summary": "「町有財産の処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の処分について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第20号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-26",
+   "level": "normal",
+   "summary": "「令和8年度那須町一般会計補正予算（第1号）について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町一般会計補正予算（第1号）について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第21号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-27",
+   "level": "normal",
+   "summary": "「令和8年度那須町水道事業会計補正予算（第1号）について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第22号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町水道事業会計補正予算（第1号）について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に議案第22号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-28",
+   "level": "normal",
+   "summary": "「町有財産の取得について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に【追加議案】議案第23号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の取得について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に【追加議案】議案第23号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f84f3f17.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-3-june-29",
+   "level": "normal",
+   "summary": "「栃木県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に日程第30号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「栃木県後期高齢者医療広域連合議会議員の選挙について」は、令和8年第3回那須町議会定例会（6月定例会）の公式資料に日程第30号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8eff3d6e.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-4-july-extra-01",
+   "level": "normal",
+   "summary": "「室野井辺地総合整備計画及び大沢辺地総合整備計画の専決処分について」は、令和8年第4回那須町議会臨時会の公式資料に議案第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「室野井辺地総合整備計画及び大沢辺地総合整備計画の専決処分について」は、令和8年第4回那須町議会臨時会の公式資料に議案第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-4-july-extra-02",
+   "level": "normal",
+   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第4回那須町議会臨時会の公式資料に議案第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第4回那須町議会臨時会の公式資料に議案第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-4-july-extra-03",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について」は、令和8年第4回那須町議会臨時会の公式資料に議案第3号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の変更について」は、令和8年第4回那須町議会臨時会の公式資料に議案第3号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-4-july-extra-04",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について」は、令和8年第4回那須町議会臨時会の公式資料に議案第4号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の変更について」は、令和8年第4回那須町議会臨時会の公式資料に議案第4号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad8644c16d33.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-01",
+   "level": "normal",
+   "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-02",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-03",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-04",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-05",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第5号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に報告第5号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d14ba02070.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-06",
+   "level": "normal",
+   "summary": "「監査委員の選任について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第1号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「監査委員の選任について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第1号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-07",
+   "level": "normal",
+   "summary": "「教育委員会教育長の任命について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第2号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「教育委員会教育長の任命について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第2号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-08",
+   "level": "normal",
+   "summary": "「教育委員会委員の任命について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第3号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「教育委員会委員の任命について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第3号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-09",
+   "level": "normal",
+   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第4号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第4号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-10",
+   "level": "normal",
+   "summary": "「那須町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第5号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第5号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-11",
+   "level": "normal",
+   "summary": "「那須町住宅整備基金条例の制定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第6号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町住宅整備基金条例の制定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第6号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-12",
+   "level": "normal",
+   "summary": "「那須町税条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第7号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町税条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第7号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-13",
+   "level": "normal",
+   "summary": "「那須町公民館条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第8号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町公民館条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第8号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-14",
+   "level": "normal",
+   "summary": "「那須町保育園条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第9号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町保育園条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第9号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-15",
+   "level": "normal",
+   "summary": "「那須町水道給水条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第10号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町水道給水条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第10号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-16",
+   "level": "normal",
+   "summary": "「那須町下水道条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第11号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町下水道条例の一部を改正する条例について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第11号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-17",
+   "level": "normal",
+   "summary": "「町有財産の取得について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第12号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の取得について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第12号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-18",
+   "level": "normal",
+   "summary": "「町有財産の取得について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第13号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の取得について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第13号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-19",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の締結について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第14号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-20",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第15号として掲載されています。結果は「原案可決（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-21",
+   "level": "normal",
+   "summary": "「令和8年度那須町一般会計補正予算（第2号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町一般会計補正予算（第2号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第16号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-22",
+   "level": "normal",
+   "summary": "「令和8年度那須町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第17号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-23",
+   "level": "normal",
+   "summary": "「令和8年度那須町介護保険特別会計補正予算（第1号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町介護保険特別会計補正予算（第1号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第18号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-24",
+   "level": "normal",
+   "summary": "「令和8年度那須町水道事業会計補正予算（第2号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町水道事業会計補正予算（第2号）について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第19号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-25",
+   "level": "normal",
+   "summary": "「那須町決算審査特別委員会の設置について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議員案第1号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町決算審査特別委員会の設置について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議員案第1号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-26",
+   "level": "normal",
+   "summary": "「令和7年度那須町一般会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第20号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町一般会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第20号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-27",
+   "level": "normal",
+   "summary": "「令和7年度国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第21号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度国民健康保険特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第21号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-28",
+   "level": "normal",
+   "summary": "「令和7年度那須町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第22号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第22号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-29",
+   "level": "normal",
+   "summary": "「令和7年度那須町介護保険特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第23号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町介護保険特別会計歳入歳出決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第23号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-30",
+   "level": "normal",
+   "summary": "「令和7年度那須町水道事業会計剰余金の処分及び決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町水道事業会計剰余金の処分及び決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第24号として掲載されています。結果は「原案認定（賛成多数）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-31",
+   "level": "normal",
+   "summary": "「令和7年度那須町下水道事業会計決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和7年度那須町下水道事業会計決算認定について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に議案第25号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-32",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に【追加議案】議案第26号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に【追加議案】議案第26号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-5-september-33",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に【追加議案】議案第27号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の変更について」は、令和8年第5回那須町議会定例会（9月定例会）の公式資料に【追加議案】議案第27号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6ad865f06b97a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-01",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第1号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-02",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第2号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-03",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第3号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-04",
+   "level": "normal",
+   "summary": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町長の専決処分事項の指定に基づく専決処分の報告について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に報告第4号として掲載された報告です。議決はありません。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-05",
+   "level": "normal",
+   "summary": "「町有財産の取得の変更の専決処分について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第1号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の取得の変更の専決処分について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第1号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-06",
+   "level": "normal",
+   "summary": "「令和8年度那須町一般会計補正予算（第3号）の専決処分について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第2号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町一般会計補正予算（第3号）の専決処分について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第2号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-07",
+   "level": "normal",
+   "summary": "「那須町教育長の職務に専念する義務の特例に関する条例の制定について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第3号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町教育長の職務に専念する義務の特例に関する条例の制定について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第3号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-08",
+   "level": "normal",
+   "summary": "「那須町教育長の勤務時間、休日及び休暇に関する条例の制定について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第4号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町教育長の勤務時間、休日及び休暇に関する条例の制定について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第4号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-09",
+   "level": "normal",
+   "summary": "「那須町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第5号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第5号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-10",
+   "level": "normal",
+   "summary": "「那須町介護保険財政調整基金の設置、管理及び処分に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第6号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町介護保険財政調整基金の設置、管理及び処分に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第6号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-11",
+   "level": "normal",
+   "summary": "「那須町重度心身障害者医療費助成に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第7号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町重度心身障害者医療費助成に関する条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第7号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-12",
+   "level": "normal",
+   "summary": "「那須町指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第8号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第8号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-13",
+   "level": "normal",
+   "summary": "「那須町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準等を定める条例等の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第9号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準等を定める条例等の一部を改正する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第9号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-14",
+   "level": "normal",
+   "summary": "「那須町共同利用模範牧場設置、管理及び使用料条例等を廃止する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第10号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「那須町共同利用模範牧場設置、管理及び使用料条例等を廃止する条例について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第10号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-15",
+   "level": "normal",
+   "summary": "「町有財産の無償譲渡について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第11号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「町有財産の無償譲渡について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第11号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-16",
+   "level": "normal",
+   "summary": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第12号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「下水道資源化工場施設の建設及び維持管理に関する事務の委託に関する規約の変更について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第12号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-17",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第13号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第13号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-18",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第14号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第14号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-19",
+   "level": "normal",
+   "summary": "「令和8年度那須町一般会計補正予算（第4号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第15号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町一般会計補正予算（第4号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第15号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-20",
+   "level": "normal",
+   "summary": "「令和8年度那須町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第16号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第16号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-21",
+   "level": "normal",
+   "summary": "「令和8年度那須町介護保険特別会計補正予算（第2号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第17号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町介護保険特別会計補正予算（第2号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第17号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-22",
+   "level": "normal",
+   "summary": "「令和8年度那須町水道事業会計補正予算（第3号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第18号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「令和8年度那須町水道事業会計補正予算（第3号）について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に議案第18号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2538c42a.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-23",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に【追加議案】議案第19号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「工事請負契約の締結について」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に【追加議案】議案第19号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b28ab1ac4fe5.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-24",
+   "level": "normal",
+   "summary": "「非現業の職員の労働基準監督に関する陳情」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に陳情第1号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「非現業の職員の労働基準監督に関する陳情」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に陳情第1号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2837feab.pdf"
+  },
+  {
+   "bill_id": "nasu-r8-6-december-25",
+   "level": "normal",
+   "summary": "「会計年度任用職員の勤務条件に関する陳情」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に陳情第2号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "body": "「会計年度任用職員の勤務条件に関する陳情」は、令和8年第6回那須町議会定例会（12月定例会）の公式資料に陳情第2号として掲載されています。議決結果は公式サイトで未公表です。公式資料（那須町公式ホームページ）に基づきます。",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2837feab.pdf"
   }
  ],
  "general_questions": [
   {
-   "session_id": "r8-june",
-   "member_name": "坂本正代",
+   "session_id": "r8-3-june",
+   "member_name": "関幸夫",
    "faction": null,
    "topics": [
-    "用水路の安全対策について",
-    "ナフサ不足で村政に影響はあるか"
+    "入札制度について",
+    "観光振興について",
+    "林業振興について",
+    "公共交通について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8fabd3af.pdf",
    "sort_order": 1
   },
   {
-   "session_id": "r8-june",
-   "member_name": "大田貢",
+   "session_id": "r8-3-june",
+   "member_name": "田村浪行",
    "faction": null,
    "topics": [
-    "ふるさと文化財の森について",
-    "白川郷学園部活動について"
+    "自殺防止対策について",
+    "命の安全教育について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8fabd3af.pdf",
    "sort_order": 2
   },
   {
-   "session_id": "r8-june",
-   "member_name": "川田一浩",
+   "session_id": "r8-3-june",
+   "member_name": "池澤昇秋",
    "faction": null,
    "topics": [
-    "村民への給付制度の拡充支援について",
-    "酒蔵の建設支援の実態と酒米の生産供給について"
+    "平山町長公約ついて",
+    "消防団詰所の有効活用について",
+    "那須町水道ビジョン・経営戦略について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8fabd3af.pdf",
    "sort_order": 3
   },
   {
-   "session_id": "r8-june",
-   "member_name": "平田律代",
+   "session_id": "r8-3-june",
+   "member_name": "小野曜子",
    "faction": null,
    "topics": [
-    "在宅高齢者の見守りネットワークの構築にむけて"
+    "町立保育園等について",
+    "移住定住促進について",
+    "新婚・子育て世代の住宅政策について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a18f8fabd3af.pdf",
    "sort_order": 4
   },
   {
-   "session_id": "r8-june",
-   "member_name": "大田忠広",
+   "session_id": "r8-5-september",
+   "member_name": "小野曜子",
    "faction": null,
    "topics": [
-    "防犯カメラの設置について",
-    "消防団員の減について"
+    "非核三原則について",
+    "電子投票について",
+    "障害者医療について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "宮部俊典",
-   "faction": null,
-   "topics": [
-    "熊対策問題について",
-    "シビック・プライド推進について",
-    "白川村過疎地域持続的発展計画書について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "大田貢",
-   "faction": null,
-   "topics": [
-    "世界遺産白川郷地内への渋滞対策と白川橋歩道整備ついて",
-    "成原村長の今後の進退について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156215c33.pdf",
    "sort_order": 1
   },
   {
-   "session_id": "r8-september",
-   "member_name": "川田一浩",
+   "session_id": "r8-5-september",
+   "member_name": "加藤真理",
    "faction": null,
    "topics": [
-    "せせらぎ駐車場大型バスの予約制に伴う管理運営について"
+    "高齢者の生きがいづくりについて",
+    "町における生理用品の支援について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156215c33.pdf",
    "sort_order": 2
   },
   {
-   "session_id": "r8-september",
-   "member_name": "坂本正代",
+   "session_id": "r8-5-september",
+   "member_name": "室井髙男",
    "faction": null,
    "topics": [
-    "災害時における避難所の整備と運営について",
-    "災害時におけるドローンの活用について"
+    "森林環境譲与税について",
+    "ごみの集積所について",
+    "入札について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156215c33.pdf",
    "sort_order": 3
   },
   {
-   "session_id": "r8-september",
-   "member_name": "平田律代",
+   "session_id": "r8-5-september",
+   "member_name": "増山このみ",
    "faction": null,
    "topics": [
-    "金利上昇・物価高の中で、村民所得と暮らしを守る白川村の「稼ぐ力」について"
+    "黒田原地域の将来像とまちづくりについて",
+    "部活動地域展開と持続可能な地域クラブ活動について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156215c33.pdf",
    "sort_order": 4
   },
   {
-   "session_id": "r8-september",
-   "member_name": "大田忠広",
+   "session_id": "r8-5-september",
+   "member_name": "平山輝貴",
    "faction": null,
    "topics": [
-    "豪雪災害や土砂災害に対する対応について"
+    "人口減少社会を見据えた施策について",
+    "町基幹産業である農業施策について"
    ],
    "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156215c33.pdf",
    "sort_order": 5
   },
   {
-   "session_id": "r8-september",
-   "member_name": "宮部俊典",
+   "session_id": "r8-5-september",
+   "member_name": "池澤昇秋",
    "faction": null,
    "topics": [
-    "防犯に対する強い意識について",
-    "ネットリテラシー教育について"
+    "住民負担の軽減につながる葬儀の簡素化の取組みについて",
+    "町民の安全・安心を守る防犯対策の強化について",
+    "決算不用額と住民サービスについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156e069db.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-5-september",
+   "member_name": "田村浪行",
+   "faction": null,
+   "topics": [
+    "ＲＳウイルス感染症対策について",
+    "成年後見制度について",
+    "遺贈寄付について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a8d156e069db.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "平山輝貴",
+   "faction": null,
+   "topics": [
+    "農業の担い手確保について",
+    "道の駅の運営体制について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/r8_3_teirei_ippan_.pdf",
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2ac14621.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "木村秀一",
+   "faction": null,
+   "topics": [
+    "地域医療について",
+    "移住定住施策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2ac14621.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "三浦陽子",
+   "faction": null,
+   "topics": [
+    "那須町こども計画の推進について",
+    "創業支援の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2ac14621.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "増山このみ",
+   "faction": null,
+   "topics": [
+    "那須町が目指す教育の実現と地域への展開について",
+    "公正で信頼される選挙と投票率向上に向けた取組みについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2ac14621.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "小野曜子",
+   "faction": null,
+   "topics": [
+    "防災対策について",
+    "国民健康保険について",
+    "介護保険について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2ac14621.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "池澤昇秋",
+   "faction": null,
+   "topics": [
+    "町民所得の向上に向けた取組みについて",
+    "休日における地域公共交通の確保について",
+    "総合運動公園整備構想と基金のあり方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2bb482a9.pdf",
    "sort_order": 6
+  },
+  {
+   "session_id": "r8-6-december",
+   "member_name": "田村浪行",
+   "faction": null,
+   "topics": [
+    "孤立のない地域社会づくりについて",
+    "養子制度について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/6b08f2bb482a9.pdf",
+   "sort_order": 7
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "森崎敏克",
-   "role": "議長",
+   "name": "加藤真理",
+   "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 2,
-   "name": "宮部俊典",
-   "role": "副議長",
+   "name": "増山このみ",
+   "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3317/gikai51.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 3,
-   "name": "大田貢",
+   "name": "三浦陽子",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 4,
-   "name": "坂本正代",
+   "name": "平山輝貴",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 5,
-   "name": "川田一浩",
+   "name": "田村浪行",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 6,
-   "name": "平田律代",
-   "role": null,
+   "name": "関幸夫",
+   "role": "副議長",
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   },
   {
    "seat_number": 7,
-   "name": "大田忠広",
+   "name": "木村秀一",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_teirei_ippan.pdf"
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "井上豊",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "薄井博光",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "室井髙男",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "池澤昇秋",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "小野曜子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "齋藤則人",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4d7f53b056.pdf"
   }
  ]
 }
